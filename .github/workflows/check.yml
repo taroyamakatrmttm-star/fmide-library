@@ -125,8 +125,12 @@ jobs:
           # Only the packs this push added may get records, and only for the account that shared them.
           node -e '
             const r = JSON.parse(require("fs").readFileSync("before.json", "utf8"));
+            // A pack file may have any name ending in .fmide-pack.json (fmIDE #189): its id is
+            // the one inside the file, as the checker reads it.
             const added = require("fs").readFileSync("added.txt", "utf8").split("\n")
-              .map(f => (/^packs\/([^/]+)\.fmide-pack\.json$/.exec(f) || [])[1]).filter(Boolean);
+              .filter(f => /^packs\/[^/]+\.fmide-pack\.json$/.test(f))
+              .map(f => { try { const id = JSON.parse(require("fs").readFileSync("lib/" + f, "utf8")).pack.id; return typeof id === "string" ? id : null; } catch(e) { return null; } })
+              .filter(Boolean);
             const missing = Object.keys((r.recordsToAdd && r.recordsToAdd.packs) || {});
             const others = missing.filter(id => !added.includes(id));
             if(others.length) { console.log("::error::Packs without records that this push did not add: " + others.join(", ") + ". A maintainer adds their records."); process.exit(1); }
