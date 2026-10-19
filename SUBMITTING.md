@@ -25,7 +25,7 @@ A CC BY 4.0 licence can't be taken back for copies people already have. If your 
 - **Review:** the maintainer reviews every pack and may accept or refuse it, without having to give a reason.
 - **No edits:** once approved, a pack is never changed. A new version of your work goes in a new pack.
 - **Families:** the first approved pack holding a template or function family makes your account its owner. Only the owner adds versions to it. The maintainer may change an owner only in a pull request of its own.
-- **Takedowns:** the maintainer may remove a pack at any time, for example after a report that it holds something that wasn't the submitter's to share. Its records stay, so its ids are never used again.
+- **Takedowns:** the maintainer may remove a pack at any time, for example after a report that it holds something that wasn't the submitter's to share. Its records stay, so its ids are never used again by anyone else; the pack's own account may share its items again, and the maintainer sees that in the check.
 - **Publishing:** approved packs may be published on the fmIDE website's library catalogue, with their title, author, description, tags and items.
 
 ## 5. No warranty
