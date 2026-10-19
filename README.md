@@ -8,7 +8,7 @@ Everything here is formulas and layout, never code: fmIDE reads a pack with its 
 
 ## Using a pack
 
-1. Find the pack in the [catalogue](https://fmide.pages.dev/library/) and download it from its page (or download the file from `packs/` here; each is named `<pack id>.fmide-pack.json`).
+1. Find the pack in the [catalogue](https://fmide.pages.dev/library/) and download it from its page (or download the file from `packs/` here; the site publishes each as `<pack id>.fmide-pack.json`).
 2. In fmIDE: **File → Open Library Pack…**, choose the file, look at the preview, untick anything you don't want, and click **Add to My Library**.
 
 fmIDE shows where each item came from, including its author and pack, in the Templates window and the Functions manager. That line is the credit CC BY 4.0 asks for.
@@ -17,7 +17,7 @@ fmIDE shows where each item came from, including its author and pack, in the Tem
 
 1. In fmIDE, **File → Save as Library Pack…**: give it a title, your author name (always the same one), a description and tags, and tick what to share. A recipe takes its parts along, and a function takes the functions it calls.
 2. Read the [submission terms](SUBMITTING.md). By submitting, you agree to them and license your items under CC BY 4.0.
-3. Open a pull request that adds your file to `packs/`, **named after its pack id**: `packs/<pack id>.fmide-pack.json`. Tick the box in the pull-request template.
+3. Open a pull request that adds your file to `packs/`, under **any name ending in `.fmide-pack.json`**: fmIDE saves it as `<title> (<start of its id>).fmide-pack.json`, and you may keep or change that name. The pack id inside the file is what counts: two files holding the same id are refused, and the site publishes each pack as `library/packs/<pack id>.fmide-pack.json`. Packs already here keep their names. Tick the box in the pull-request template.
 4. The automatic check posts a report on the pull request. You never edit `families.json`, `authors.json` or `packs.json`: the report lists your pack's records, and they are written automatically when the pull request is merged.
 5. The maintainer reviews every pack and merges it. Once merged, a pack is **never edited**: to share a new version, save a new pack.
 
