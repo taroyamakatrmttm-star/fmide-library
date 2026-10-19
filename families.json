@@ -2,6 +2,22 @@
   "kind": "fmIDE-library-families",
   "version": 1,
   "families": {
+    "059bb4d7-14e9-417e-993a-a43c2d03502e": {
+      "type": "template",
+      "kind": "module",
+      "accountId": 333327860,
+      "account": "taroyamakatrmttm-star",
+      "firstPack": "fa1ef5cf-fec3-48f4-b880-884d443898bf",
+      "added": "2026-10-19"
+    },
+    "0aaebaad-2402-4030-b972-d50b81b241a1": {
+      "type": "template",
+      "kind": "recipe",
+      "accountId": 333327860,
+      "account": "taroyamakatrmttm-star",
+      "firstPack": "fa1ef5cf-fec3-48f4-b880-884d443898bf",
+      "added": "2026-10-19"
+    },
     "0b56419b-a0d3-41b0-baeb-5ad2db2fc673": {
       "type": "template",
       "kind": "module",
@@ -10,6 +26,53 @@
       "firstPack": "c526c522-a94f-4c62-8c03-add8dfc7444d",
       "added": "2026-10-04"
     },
+    "0fe5c18b-3b74-48d3-be1c-7e55bf3a7d75": {
+      "type": "template",
+      "kind": "recipe",
+      "accountId": 333327860,
+      "account": "taroyamakatrmttm-star",
+      "firstPack": "fa1ef5cf-fec3-48f4-b880-884d443898bf",
+      "added": "2026-10-19"
+    },
+    "1450d9b3-f118-4ec2-8586-8659d25181d9": {
+      "type": "function",
+      "accountId": 333327860,
+      "account": "taroyamakatrmttm-star",
+      "firstPack": "fa1ef5cf-fec3-48f4-b880-884d443898bf",
+      "added": "2026-10-19"
+    },
+    "25d0b97e-e9c0-43ea-a84c-8e5b816f73a0": {
+      "type": "template",
+      "kind": "module",
+      "accountId": 333327860,
+      "account": "taroyamakatrmttm-star",
+      "firstPack": "fa1ef5cf-fec3-48f4-b880-884d443898bf",
+      "added": "2026-10-19"
+    },
+    "2bc054ac-b0db-400a-bb01-e7a02ff9f293": {
+      "type": "template",
+      "kind": "system",
+      "accountId": 333327860,
+      "account": "taroyamakatrmttm-star",
+      "firstPack": "fa1ef5cf-fec3-48f4-b880-884d443898bf",
+      "added": "2026-10-19"
+    },
+    "4d5e8a95-dce8-4380-8c11-3184afc98b0a": {
+      "type": "template",
+      "kind": "module",
+      "accountId": 333327860,
+      "account": "taroyamakatrmttm-star",
+      "firstPack": "fa1ef5cf-fec3-48f4-b880-884d443898bf",
+      "added": "2026-10-19"
+    },
+    "50e74bb6-c26e-4fdc-a17d-eda100a2d22b": {
+      "type": "template",
+      "kind": "module",
+      "accountId": 333327860,
+      "account": "taroyamakatrmttm-star",
+      "firstPack": "fa1ef5cf-fec3-48f4-b880-884d443898bf",
+      "added": "2026-10-19"
+    },
     "5592ec75-0ce9-48d7-88a1-377eb2b59d9a": {
       "type": "template",
       "kind": "module",
@@ -17,6 +80,21 @@
       "account": "taroyamakatrmttm-star",
       "firstPack": "dab0e7a7-139e-430d-bff6-6dc405066113",
       "added": "2026-09-27"
+    },
+    "5900cb9a-c0e8-4f5e-b180-d6377b4d05a3": {
+      "type": "function",
+      "accountId": 333327860,
+      "account": "taroyamakatrmttm-star",
+      "firstPack": "fa1ef5cf-fec3-48f4-b880-884d443898bf",
+      "added": "2026-10-19"
+    },
+    "5af1eb24-24d4-4c6f-94c6-05064a761585": {
+      "type": "template",
+      "kind": "recipe",
+      "accountId": 333327860,
+      "account": "taroyamakatrmttm-star",
+      "firstPack": "fa1ef5cf-fec3-48f4-b880-884d443898bf",
+      "added": "2026-10-19"
     },
     "63f16571-8006-44a9-9fab-810561fed9ce": {
       "type": "function",
@@ -41,6 +119,37 @@
       "firstPack": "dab0e7a7-139e-430d-bff6-6dc405066113",
       "added": "2026-09-27"
     },
+    "72d20431-47f5-4fac-bc54-8ae03075b34b": {
+      "type": "template",
+      "kind": "module",
+      "accountId": 333327860,
+      "account": "taroyamakatrmttm-star",
+      "firstPack": "fa1ef5cf-fec3-48f4-b880-884d443898bf",
+      "added": "2026-10-19"
+    },
+    "74a08cb1-1225-4ce0-86ef-e9da80dd6dc2": {
+      "type": "function",
+      "accountId": 333327860,
+      "account": "taroyamakatrmttm-star",
+      "firstPack": "fa1ef5cf-fec3-48f4-b880-884d443898bf",
+      "added": "2026-10-19"
+    },
+    "76796e97-c073-4ece-9125-4873764b72e2": {
+      "type": "template",
+      "kind": "module",
+      "accountId": 333327860,
+      "account": "taroyamakatrmttm-star",
+      "firstPack": "fa1ef5cf-fec3-48f4-b880-884d443898bf",
+      "added": "2026-10-19"
+    },
+    "800cf3a8-5258-40da-8c73-9938256c237a": {
+      "type": "template",
+      "kind": "module",
+      "accountId": 333327860,
+      "account": "taroyamakatrmttm-star",
+      "firstPack": "fa1ef5cf-fec3-48f4-b880-884d443898bf",
+      "added": "2026-10-19"
+    },
     "88720329-86aa-44b0-a79d-3764ae6644b7": {
       "type": "template",
       "kind": "module",
@@ -48,6 +157,30 @@
       "account": "taroyamakatrmttm-star",
       "firstPack": "c526c522-a94f-4c62-8c03-add8dfc7444d",
       "added": "2026-10-04"
+    },
+    "8cbe7cdf-3b81-45bc-bec5-0813e780d0c7": {
+      "type": "template",
+      "kind": "module",
+      "accountId": 333327860,
+      "account": "taroyamakatrmttm-star",
+      "firstPack": "fa1ef5cf-fec3-48f4-b880-884d443898bf",
+      "added": "2026-10-19"
+    },
+    "92978eb0-ea3c-4fcb-91ae-779be596c65e": {
+      "type": "template",
+      "kind": "module",
+      "accountId": 333327860,
+      "account": "taroyamakatrmttm-star",
+      "firstPack": "fa1ef5cf-fec3-48f4-b880-884d443898bf",
+      "added": "2026-10-19"
+    },
+    "953cbb7e-b936-497b-a000-7ec82dcdc9cb": {
+      "type": "template",
+      "kind": "recipe",
+      "accountId": 333327860,
+      "account": "taroyamakatrmttm-star",
+      "firstPack": "fa1ef5cf-fec3-48f4-b880-884d443898bf",
+      "added": "2026-10-19"
     },
     "95e44fe5-61a4-413f-8b81-666cbc718030": {
       "type": "template",
@@ -81,6 +214,14 @@
       "firstPack": "035b03a9-cca5-473e-b112-ffc0d33d5f53",
       "added": "2026-10-04"
     },
+    "af469029-211b-448a-bbc4-54f0bd861449": {
+      "type": "template",
+      "kind": "module",
+      "accountId": 333327860,
+      "account": "taroyamakatrmttm-star",
+      "firstPack": "fa1ef5cf-fec3-48f4-b880-884d443898bf",
+      "added": "2026-10-19"
+    },
     "b3a36d3b-87ed-4405-96f0-1086887917bb": {
       "type": "template",
       "kind": "module",
@@ -88,6 +229,14 @@
       "account": "taroyamakatrmttm-star",
       "firstPack": "c526c522-a94f-4c62-8c03-add8dfc7444d",
       "added": "2026-10-04"
+    },
+    "b7eca376-1ab6-49a3-84ac-440862fc9abe": {
+      "type": "template",
+      "kind": "module",
+      "accountId": 333327860,
+      "account": "taroyamakatrmttm-star",
+      "firstPack": "fa1ef5cf-fec3-48f4-b880-884d443898bf",
+      "added": "2026-10-19"
     },
     "be7df1bc-aa2f-4542-b690-f04a74d3c52c": {
       "type": "template",
@@ -97,6 +246,21 @@
       "firstPack": "dab0e7a7-139e-430d-bff6-6dc405066113",
       "added": "2026-09-27"
     },
+    "cca66bcd-1265-4630-b0be-330c6aa6f5c1": {
+      "type": "function",
+      "accountId": 333327860,
+      "account": "taroyamakatrmttm-star",
+      "firstPack": "fa1ef5cf-fec3-48f4-b880-884d443898bf",
+      "added": "2026-10-19"
+    },
+    "d677bf70-8360-4963-ae66-16320f0cafa2": {
+      "type": "template",
+      "kind": "module",
+      "accountId": 333327860,
+      "account": "taroyamakatrmttm-star",
+      "firstPack": "fa1ef5cf-fec3-48f4-b880-884d443898bf",
+      "added": "2026-10-19"
+    },
     "d93517f8-7e53-4fef-a42f-56fffd2c14c9": {
       "type": "template",
       "kind": "module",
@@ -105,12 +269,52 @@
       "firstPack": "c526c522-a94f-4c62-8c03-add8dfc7444d",
       "added": "2026-10-04"
     },
+    "df621432-c92f-4772-b57e-431f443208a9": {
+      "type": "template",
+      "kind": "module",
+      "accountId": 333327860,
+      "account": "taroyamakatrmttm-star",
+      "firstPack": "fa1ef5cf-fec3-48f4-b880-884d443898bf",
+      "added": "2026-10-19"
+    },
     "e1c60128-c669-4c68-b66f-6e2e9b86f234": {
       "type": "function",
       "accountId": 333327860,
       "account": "taroyamakatrmttm-star",
       "firstPack": "dab0e7a7-139e-430d-bff6-6dc405066113",
       "added": "2026-09-27"
+    },
+    "ed1f255a-90be-4ab6-ba0b-af6ea51b8e15": {
+      "type": "template",
+      "kind": "module",
+      "accountId": 333327860,
+      "account": "taroyamakatrmttm-star",
+      "firstPack": "fa1ef5cf-fec3-48f4-b880-884d443898bf",
+      "added": "2026-10-19"
+    },
+    "edeb0c92-92c1-4462-bbf9-364e2b4efef4": {
+      "type": "template",
+      "kind": "module",
+      "accountId": 333327860,
+      "account": "taroyamakatrmttm-star",
+      "firstPack": "fa1ef5cf-fec3-48f4-b880-884d443898bf",
+      "added": "2026-10-19"
+    },
+    "f0aa9a72-f390-4496-9780-484074d336d5": {
+      "type": "template",
+      "kind": "module",
+      "accountId": 333327860,
+      "account": "taroyamakatrmttm-star",
+      "firstPack": "fa1ef5cf-fec3-48f4-b880-884d443898bf",
+      "added": "2026-10-19"
+    },
+    "f115c9cf-b2f4-4de0-824e-ff59dd846c2d": {
+      "type": "template",
+      "kind": "module",
+      "accountId": 333327860,
+      "account": "taroyamakatrmttm-star",
+      "firstPack": "fa1ef5cf-fec3-48f4-b880-884d443898bf",
+      "added": "2026-10-19"
     },
     "f1807494-af31-42b2-801f-0bd8ca0680b8": {
       "type": "template",
@@ -135,6 +339,13 @@
       "account": "taroyamakatrmttm-star",
       "firstPack": "035b03a9-cca5-473e-b112-ffc0d33d5f53",
       "added": "2026-10-04"
+    },
+    "f9562bd4-051d-476c-932c-bfb007fb1456": {
+      "type": "function",
+      "accountId": 333327860,
+      "account": "taroyamakatrmttm-star",
+      "firstPack": "fa1ef5cf-fec3-48f4-b880-884d443898bf",
+      "added": "2026-10-19"
     },
     "fb2584b4-7497-4a80-815d-a664add3cd27": {
       "type": "template",
