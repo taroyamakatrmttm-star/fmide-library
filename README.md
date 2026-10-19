@@ -29,8 +29,9 @@ The check enforces them. It is fmIDE's own pack checker, `tools/check-pack.js --
 - **Only CC BY 4.0.** Anyone may use, change and share the items, commercially too, with credit to the author.
 - **A family belongs to its first author.** A template or function family belongs to the GitHub account that first shared it (recorded in `families.json`), and only that account adds new versions to it. This stops a stranger publishing a "version 4" of your template that every canvas made from it would then offer as an update.
 - **Sharing someone else's item again:** only an exact copy of a version approved in their pack, carrying the record of where it came from (fmIDE keeps that record when you share it again). Your own changes to someone else's item go in as a new template or function of your own.
+- **Sharing your own version again** (in a new pack, for example as a part a recipe needs) is fine. It must be the same version, except that it may carry a different Excel layout or fmGraph board: fmIDE attaches those to a version without making a new one.
 - **One author name per account.** The author name in your packs must be the one recorded for your GitHub account in `authors.json`, and no two accounts use the same name.
-- **Ids are never used twice.** A pack id or version id stays taken, even after a takedown. fmIDE gives new ids every time you save.
+- **Ids are never used twice.** A pack id or version id stays taken, even after a takedown. fmIDE gives new ids every time you save. The one exception: the account whose pack was taken down may share that pack's templates and functions again in a new pack; nobody else can.
 - **Records are only ever added.** `families.json`, `authors.json` and `packs.json` are never changed or cut down by a submission. A change of a family's owner is a separate pull request by the maintainer.
 
 ## The records
@@ -48,7 +49,7 @@ Their exact format is in fmIDE's [`docs/file-formats.md`](https://github.com/tar
 
 If a pack holds something that isn't its author's to share, credits the wrong person, or is harmful or broken, open an issue with the **Report an item** form. Each pack's page in the catalogue has a **Report this pack** link that opens the form with the pack id filled in.
 
-A takedown removes the pack file from the library and from the catalogue. Its records stay, so its ids are never used again, and family ownership doesn't change. Copies people have already downloaded stay theirs, under CC BY 4.0.
+A takedown removes the pack file from the library and from the catalogue. Its records stay, so its ids are never used again (except by the pack's own account, which may share its items again), and family ownership doesn't change. Copies people have already downloaded stay theirs, under CC BY 4.0.
 
 ## For the maintainer
 
