@@ -2,7 +2,7 @@
   "kind": "fmIDE-library-pack",
   "version": 5,
   "pack": {
-    "id": "b65094af-ea1c-4fcd-9c74-c8fd0d2f8e72",
+    "id": "06baf293-45c5-4f9c-9ffc-17769a48deda",
     "title": "三表モデル（日本語版）",
     "author": "TRMTTM",
     "licence": "CC-BY-4.0",
@@ -23,10 +23,10 @@
       "description": "期首残高 ＋ 増加 − 減少 ＝ 期末残高。残高推移の基本形です。",
       "group": "ユーティリティ",
       "kind": "module",
-      "family": "76c34e7e-c6d5-494d-99dd-5735f0f086c2",
+      "family": "a3427577-9347-4dc4-a61e-b5c654f5f931",
       "version": 1,
       "note": "英語版「Corkscrew」v1 の日本語版",
-      "versionId": "39f6b96f-02a2-4d2e-867f-3fdb5b5cd6b3",
+      "versionId": "3bd4b700-6cfe-4fc9-9490-ca608a835e48",
       "data": {
         "version": 7,
         "kind": "module",
@@ -147,7 +147,7 @@
       },
       "attachments": {
         "excel": {
-          "family": "76c34e7e-c6d5-494d-99dd-5735f0f086c2",
+          "family": "a3427577-9347-4dc4-a61e-b5c654f5f931",
           "name": "残高推移",
           "rows": [
             {
@@ -213,10 +213,10 @@
       "description": "貸借対照表。各モジュールが「BS …」のリンクで資産・負債・純資産の各行に流し込みます。",
       "group": "財務諸表",
       "kind": "module",
-      "family": "cfe3a5a6-964f-4c2b-a087-aca1a63cb43a",
+      "family": "57a5ae4c-0dc7-4d56-add7-57f1e97b6605",
       "version": 1,
       "note": "英語版「Balance Sheet」v7 の日本語版",
-      "versionId": "06dc8535-b94c-421e-840f-4ec55b683b7d",
+      "versionId": "ffe5d767-b834-4c3c-9a8b-5bda525aa90a",
       "data": {
         "version": 7,
         "kind": "module",
@@ -953,7 +953,7 @@
       },
       "attachments": {
         "excel": {
-          "family": "cfe3a5a6-964f-4c2b-a087-aca1a63cb43a",
+          "family": "57a5ae4c-0dc7-4d56-add7-57f1e97b6605",
           "name": "貸借対照表",
           "rows": [
             {
@@ -1225,7 +1225,7 @@
           "form": "template",
           "template": {
             "kind": "module",
-            "family": "cfe3a5a6-964f-4c2b-a087-aca1a63cb43a",
+            "family": "57a5ae4c-0dc7-4d56-add7-57f1e97b6605",
             "name": "貸借対照表"
           },
           "active": 0,
@@ -1301,7 +1301,7 @@
               "sliders": []
             }
           ],
-          "family": "cfe3a5a6-964f-4c2b-a087-aca1a63cb43a"
+          "family": "57a5ae4c-0dc7-4d56-add7-57f1e97b6605"
         }
       }
     },
@@ -1310,10 +1310,10 @@
       "description": "資産合計と負債純資産合計の差が許容誤差の内にあるかを毎期確かめます。",
       "group": "ユーティリティ",
       "kind": "module",
-      "family": "f883b47c-4232-459b-9801-84654e99b160",
+      "family": "083e37a1-5b4a-4833-8a54-c44dc2eeed5d",
       "version": 1,
       "note": "英語版「Audit BS」v6 の日本語版",
-      "versionId": "c07c81ca-146f-4850-ad4a-158ab44b5408",
+      "versionId": "1d946d71-2b27-4566-9209-2578f0727677",
       "data": {
         "version": 7,
         "kind": "module",
@@ -1532,7 +1532,7 @@
       },
       "attachments": {
         "excel": {
-          "family": "f883b47c-4232-459b-9801-84654e99b160",
+          "family": "083e37a1-5b4a-4833-8a54-c44dc2eeed5d",
           "name": "貸借対照表の検証",
           "tabName": "検証",
           "rows": [
@@ -1616,10 +1616,10 @@
       "description": "販売単価 × 販売数量 ＝ 売上高。売上高は「IS 売上高」へ流れます。",
       "group": "取引",
       "kind": "module",
-      "family": "88aa5fd6-6ffa-48e3-a0e8-6aa8e7a89407",
+      "family": "63f0b891-2399-4351-bfc6-c16f6780b7ce",
       "version": 1,
       "note": "英語版「Revenue」v3 の日本語版",
-      "versionId": "3cae0888-6771-452d-9335-8b9901c78058",
+      "versionId": "7d63befd-ca23-4f46-8946-21260dfe07e8",
       "data": {
         "version": 7,
         "kind": "module",
@@ -1693,7 +1693,7 @@
       },
       "attachments": {
         "excel": {
-          "family": "88aa5fd6-6ffa-48e3-a0e8-6aa8e7a89407",
+          "family": "63f0b891-2399-4351-bfc6-c16f6780b7ce",
           "name": "売上高",
           "rows": [
             {
@@ -1748,10 +1748,10 @@
       "description": "一期間の日数。回転日数から残高を出すモジュールが使います。",
       "group": "共通の入力",
       "kind": "module",
-      "family": "bbaddf03-e3e2-4437-8eb1-57f25784b564",
+      "family": "2d7cd4a7-bd58-4eea-9a24-8be9f7ead799",
       "version": 1,
       "note": "英語版「Days in a Period」v1 の日本語版",
-      "versionId": "55382497-ffb5-4713-801a-0cd025045515",
+      "versionId": "b6688f0b-d695-4d9d-acc2-1a550d03d163",
       "data": {
         "version": 7,
         "kind": "module",
@@ -1787,10 +1787,10 @@
       "description": "売掛金の残高推移。売上高 × 売掛金回転日数 ÷ 期間の日数で期末残高を出し、増減をキャッシュ・フローへ送ります。",
       "group": "取引",
       "kind": "module",
-      "family": "d1a14a36-5110-4b7b-8c91-96234486316f",
+      "family": "947afc51-9c2f-4e6b-9e9e-fd4f17c09b1e",
       "version": 1,
       "note": "英語版「AR」v6 の日本語版",
-      "versionId": "e60360d7-c7ad-4101-8c13-9efdc427bd15",
+      "versionId": "3a9a55bd-08e2-4004-98ff-534a17ce4e1a",
       "data": {
         "version": 7,
         "kind": "module",
@@ -2214,7 +2214,7 @@
       },
       "attachments": {
         "excel": {
-          "family": "d1a14a36-5110-4b7b-8c91-96234486316f",
+          "family": "947afc51-9c2f-4e6b-9e9e-fd4f17c09b1e",
           "name": "売掛金",
           "rows": [
             {
@@ -2343,10 +2343,10 @@
       "description": "売上高 ×（1 − 売上総利益率）＝ 売上原価。",
       "group": "取引",
       "kind": "module",
-      "family": "0532fea5-8128-45a6-98eb-34e8a229ad7d",
+      "family": "ea3fb83b-071f-4adc-b67b-5ddef2afcddf",
       "version": 1,
       "note": "英語版「COGS」v3 の日本語版",
-      "versionId": "636e394a-9c00-45ee-b313-ab2e08966808",
+      "versionId": "dad026d6-8363-46eb-928a-a98d6f6b77ac",
       "data": {
         "version": 7,
         "kind": "module",
@@ -2491,7 +2491,7 @@
       },
       "attachments": {
         "excel": {
-          "family": "0532fea5-8128-45a6-98eb-34e8a229ad7d",
+          "family": "ea3fb83b-071f-4adc-b67b-5ddef2afcddf",
           "name": "売上原価",
           "rows": [
             {
@@ -2554,10 +2554,10 @@
       "description": "棚卸資産の残高推移。売上原価 × 棚卸資産回転日数 ÷ 期間の日数で期末残高を出します。",
       "group": "取引",
       "kind": "module",
-      "family": "40efab76-dad7-4275-93c0-8e5a23605538",
+      "family": "564085a2-b9df-4ea0-b6b0-9dfb40815f87",
       "version": 1,
       "note": "英語版「Inventory」v5 の日本語版",
-      "versionId": "e4813a12-9321-4fb3-8440-b7ced7e7f7f3",
+      "versionId": "37f78b0f-8166-4b67-8d01-b87340aa91eb",
       "data": {
         "version": 7,
         "kind": "module",
@@ -3013,7 +3013,7 @@
       },
       "attachments": {
         "excel": {
-          "family": "40efab76-dad7-4275-93c0-8e5a23605538",
+          "family": "564085a2-b9df-4ea0-b6b0-9dfb40815f87",
           "name": "棚卸資産",
           "rows": [
             {
@@ -3152,10 +3152,10 @@
       "description": "買掛金の残高推移。買掛金回転日数から期末残高を出し、増減をキャッシュ・フローへ送ります。",
       "group": "取引",
       "kind": "module",
-      "family": "59dd3677-d7b5-4113-966d-39bb57edbcf4",
+      "family": "f4b8bf43-6007-473c-b84e-16b4043b8c41",
       "version": 1,
       "note": "英語版「AP」v5 の日本語版",
-      "versionId": "9c248bba-6c2d-491a-bf66-e0d31b45f181",
+      "versionId": "fa755b89-fa4f-4bb0-b88f-dbeaf6e6eb53",
       "data": {
         "version": 7,
         "kind": "module",
@@ -3591,7 +3591,7 @@
       },
       "attachments": {
         "excel": {
-          "family": "59dd3677-d7b5-4113-966d-39bb57edbcf4",
+          "family": "f4b8bf43-6007-473c-b84e-16b4043b8c41",
           "name": "買掛金",
           "rows": [
             {
@@ -3720,10 +3720,10 @@
       "description": "売上高 ×（1 − 売上総利益率）＝ 売上原価、それに買掛金と棚卸資産の残高推移を一つのキャンバスにまとめたもの。",
       "group": "取引",
       "kind": "module",
-      "family": "f8b3eb6e-32a9-4ade-9e65-693e843ffe44",
+      "family": "d50bc438-6941-4ae5-944d-395e93c9bf76",
       "version": 1,
       "note": "英語版「COGS AP Inv」v1 の日本語版",
-      "versionId": "269155ec-23e0-4515-9f0c-2e03c9f2eb55",
+      "versionId": "b2a14057-1e38-4e48-994e-efd995092cfb",
       "data": {
         "version": 7,
         "kind": "module",
@@ -4399,10 +4399,10 @@
       "description": "売上高、売掛金、期間の日数をまとめて入れるレシピ。",
       "group": "取引",
       "kind": "module",
-      "family": "547d5231-1c7f-4bbc-9cf6-abb1bfc10884",
+      "family": "f6d92bf7-9917-4349-99e5-71497b58d9ba",
       "version": 1,
       "note": "英語版「Revenue AR」v1 の日本語版",
-      "versionId": "0ce7afdd-7c7c-4308-a3a8-42d7fd99c1e0",
+      "versionId": "5977d3e2-e1cc-445c-9102-423a3c9cb30b",
       "data": {
         "version": 7,
         "kind": "module",
@@ -4752,10 +4752,10 @@
       "description": "借入金の残高推移（借入れ、返済）と支払利息、利息の支払。",
       "group": "取引",
       "kind": "module",
-      "family": "01b6c0e3-fb3b-4335-be06-24c472b50034",
+      "family": "2eeb9359-0971-41b0-9a27-a99f44e235c8",
       "version": 1,
       "note": "英語版「Loan Interest」v2 の日本語版",
-      "versionId": "20f0e181-62f5-485b-aa5d-12dc5977ff44",
+      "versionId": "b0633748-9c64-4fc8-9c5d-53d6407f30a9",
       "data": {
         "version": 7,
         "kind": "module",
@@ -5049,7 +5049,7 @@
       },
       "attachments": {
         "excel": {
-          "family": "01b6c0e3-fb3b-4335-be06-24c472b50034",
+          "family": "2eeb9359-0971-41b0-9a27-a99f44e235c8",
           "name": "借入金と支払利息",
           "rows": [
             {
@@ -5162,10 +5162,10 @@
       "description": "BS の現金とウォーターフォールの現金が毎期一致するかを確かめます。",
       "group": "ユーティリティ",
       "kind": "module",
-      "family": "a08d1afd-a7c7-49ef-a0ca-2683f6376e5b",
+      "family": "2d656a91-3fc5-4a2c-af9e-2a658d48e2c2",
       "version": 1,
       "note": "英語版「Audit CFWF」v1 の日本語版",
-      "versionId": "ddffd329-5d61-4631-bdac-645f8e36d009",
+      "versionId": "c01c43d2-6f4f-47c9-b200-f54d42398d8b",
       "data": {
         "version": 7,
         "kind": "module",
@@ -5339,7 +5339,7 @@
       },
       "attachments": {
         "excel": {
-          "family": "a08d1afd-a7c7-49ef-a0ca-2683f6376e5b",
+          "family": "2d656a91-3fc5-4a2c-af9e-2a658d48e2c2",
           "name": "現金の検証",
           "rows": [
             {
@@ -5411,10 +5411,10 @@
       "description": "損益計算書。各モジュールが「IS …」のリンクで売上高、売上原価、販管費などを流し込みます。\n\n修正：減価償却費が営業利益の前に足し戻され、利益を減らしていませんでした。EBITDA で減価償却費を足し戻さず、営業利益 ＝ EBITDA − 減価償却費 です。",
       "group": "財務諸表",
       "kind": "module",
-      "family": "7520b3f4-c0f0-49f9-852d-ed48a75c432d",
+      "family": "6a7cd444-7b6b-475c-8fe2-f6e61643a1fc",
       "version": 1,
       "note": "英語版「Income Statement」v6 の日本語版。修正：減価償却費が営業利益の前に足し戻され、利益を減らしていませんでした。EBITDA で減価償却費を足し戻さず、営業利益 ＝ EBITDA − 減価償却費 です。",
-      "versionId": "08893466-615a-46e6-81fa-3e6dc0a78c31",
+      "versionId": "faac5334-2844-416d-ad97-8642a087cff0",
       "data": {
         "version": 7,
         "kind": "module",
@@ -5956,7 +5956,7 @@
       },
       "attachments": {
         "excel": {
-          "family": "7520b3f4-c0f0-49f9-852d-ed48a75c432d",
+          "family": "6a7cd444-7b6b-475c-8fe2-f6e61643a1fc",
           "name": "損益計算書",
           "rows": [
             {
@@ -6162,7 +6162,7 @@
           "form": "template",
           "template": {
             "kind": "module",
-            "family": "7520b3f4-c0f0-49f9-852d-ed48a75c432d",
+            "family": "6a7cd444-7b6b-475c-8fe2-f6e61643a1fc",
             "name": "損益計算書"
           },
           "active": 0,
@@ -6235,7 +6235,7 @@
               "sliders": []
             }
           ],
-          "family": "7520b3f4-c0f0-49f9-852d-ed48a75c432d"
+          "family": "6a7cd444-7b6b-475c-8fe2-f6e61643a1fc"
         }
       }
     },
@@ -6244,10 +6244,10 @@
       "description": "キャッシュ・フロー計算書（営業・投資・財務）。各モジュールが「CF …」のリンクで流し込みます。",
       "group": "財務諸表",
       "kind": "module",
-      "family": "fb757e73-5ade-4628-beaa-2625f4d35d97",
+      "family": "c4392c57-a9f7-4bad-8f97-927e455b4e24",
       "version": 1,
       "note": "英語版「Cash flow statement」v8 の日本語版",
-      "versionId": "041bd941-f1f5-49bd-87a1-be3b7215f050",
+      "versionId": "6f8bd94d-c600-4c68-9cd5-496a7cd4bfa5",
       "data": {
         "version": 7,
         "kind": "module",
@@ -6909,7 +6909,7 @@
       },
       "attachments": {
         "excel": {
-          "family": "fb757e73-5ade-4628-beaa-2625f4d35d97",
+          "family": "c4392c57-a9f7-4bad-8f97-927e455b4e24",
           "name": "キャッシュ・フロー計算書",
           "rows": [
             {
@@ -7214,7 +7214,7 @@
           "form": "template",
           "template": {
             "kind": "module",
-            "family": "fb757e73-5ade-4628-beaa-2625f4d35d97",
+            "family": "c4392c57-a9f7-4bad-8f97-927e455b4e24",
             "name": "キャッシュ・フロー計算書"
           },
           "active": 0,
@@ -7431,7 +7431,7 @@
               "sliders": []
             }
           ],
-          "family": "fb757e73-5ade-4628-beaa-2625f4d35d97"
+          "family": "c4392c57-a9f7-4bad-8f97-927e455b4e24"
         }
       }
     },
@@ -7440,10 +7440,10 @@
       "description": "利益剰余金の残高推移：当期純利益を加え、配当金を引きます。",
       "group": "モデルの仕組み",
       "kind": "module",
-      "family": "9e48f1a6-b9d2-4b33-bf5f-f1b2e589a5c5",
+      "family": "5666d479-b4cb-4e43-8e12-b4bc6411d103",
       "version": 1,
       "note": "英語版「Retained Earnings」v2 の日本語版",
-      "versionId": "c9abb382-e89e-4b3f-8f3a-8ea450549502",
+      "versionId": "e6fa475e-e065-4665-8422-231885044ee6",
       "data": {
         "version": 7,
         "kind": "module",
@@ -7597,7 +7597,7 @@
       },
       "attachments": {
         "excel": {
-          "family": "9e48f1a6-b9d2-4b33-bf5f-f1b2e589a5c5",
+          "family": "5666d479-b4cb-4e43-8e12-b4bc6411d103",
           "name": "利益剰余金",
           "rows": [
             {
@@ -7679,10 +7679,10 @@
       "description": "キャッシュ・ウォーターフォール：営業と投資の現金から債務の返済、借入れ、出資、配当の順に現金を割り当て、足りなければ当座借越で埋めます。",
       "group": "モデルの仕組み",
       "kind": "module",
-      "family": "70888f08-f3ce-4dc9-bc02-977d113f2f63",
+      "family": "7f105f81-bfd1-49e5-a4a4-33a3baacb136",
       "version": 1,
       "note": "英語版「CFWF」v15 の日本語版",
-      "versionId": "d619d016-056e-401a-b6f8-cfcd214c209c",
+      "versionId": "e2dd0284-c125-4c68-9dbd-1d7bc1dc2983",
       "data": {
         "version": 7,
         "kind": "module",
@@ -8211,7 +8211,7 @@
       },
       "attachments": {
         "excel": {
-          "family": "70888f08-f3ce-4dc9-bc02-977d113f2f63",
+          "family": "7f105f81-bfd1-49e5-a4a4-33a3baacb136",
           "name": "キャッシュ・ウォーターフォール",
           "rows": [
             {
@@ -8422,7 +8422,7 @@
           "form": "template",
           "template": {
             "kind": "module",
-            "family": "70888f08-f3ce-4dc9-bc02-977d113f2f63",
+            "family": "7f105f81-bfd1-49e5-a4a4-33a3baacb136",
             "name": "キャッシュ・ウォーターフォール"
           },
           "active": 0,
@@ -8507,7 +8507,7 @@
               "sliders": []
             }
           ],
-          "family": "70888f08-f3ce-4dc9-bc02-977d113f2f63"
+          "family": "7f105f81-bfd1-49e5-a4a4-33a3baacb136"
         }
       }
     },
@@ -8516,10 +8516,10 @@
       "description": "当座借越の残高推移と金利。現金が足りない期に自動で借り、余れば返します。",
       "group": "モデルの仕組み",
       "kind": "module",
-      "family": "bb32d7f7-e033-45b5-b107-f81bd0e39e8e",
+      "family": "a3bdfcd3-2a8c-4fda-a1c3-d2e219f69a1b",
       "version": 1,
       "note": "英語版「Revolver」v5 の日本語版",
-      "versionId": "3e1c7035-69f6-417c-9f45-a7deee9254aa",
+      "versionId": "40696939-6e16-4026-9ab9-2331938a3a09",
       "data": {
         "version": 7,
         "kind": "module",
@@ -8814,7 +8814,7 @@
       },
       "attachments": {
         "excel": {
-          "family": "bb32d7f7-e033-45b5-b107-f81bd0e39e8e",
+          "family": "a3bdfcd3-2a8c-4fda-a1c3-d2e219f69a1b",
           "name": "当座借越",
           "rows": [
             {
@@ -8912,10 +8912,10 @@
       "description": "検証に使う許容誤差（0.001）。",
       "group": "共通の入力",
       "kind": "module",
-      "family": "6def1a12-5f93-4f2b-8503-531761842d45",
+      "family": "de5935a0-57a1-4fe9-9d6d-06bfe4e1ab42",
       "version": 1,
       "note": "英語版「Tolerance」v2 の日本語版",
-      "versionId": "93df2d91-d827-46e3-ba92-5ce346266629",
+      "versionId": "b9f6c516-156e-4b74-bfb1-9676e8910c01",
       "data": {
         "version": 7,
         "kind": "module",
@@ -8951,10 +8951,10 @@
       "description": "未払利息の残高推移。支払日数から期末残高を出します。",
       "group": "取引",
       "kind": "module",
-      "family": "70b1919b-68cd-4110-8681-585dc7aaa37c",
+      "family": "c0de4352-d51c-4f24-aebd-4a8e41754091",
       "version": 1,
       "note": "英語版「Interest Payable」v3 の日本語版",
-      "versionId": "21816a32-29c5-4e3b-8aef-bde5f9acd790",
+      "versionId": "22df5c36-a0d3-4071-9c96-af93179263d5",
       "data": {
         "version": 7,
         "kind": "module",
@@ -9390,7 +9390,7 @@
       },
       "attachments": {
         "excel": {
-          "family": "70b1919b-68cd-4110-8681-585dc7aaa37c",
+          "family": "c0de4352-d51c-4f24-aebd-4a8e41754091",
           "name": "未払利息",
           "rows": [
             {
@@ -9526,10 +9526,10 @@
       "description": "未払法人税等の残高推移。",
       "group": "取引",
       "kind": "module",
-      "family": "20a79ff6-a152-45fa-a553-07c1b1cf666d",
+      "family": "a2c231f8-94bf-4819-aaec-07f96ef8d6aa",
       "version": 1,
       "note": "英語版「Income Tax Payable」v5 の日本語版",
-      "versionId": "6657e468-ae76-4d92-8eee-9b5deca52216",
+      "versionId": "abea1098-f846-4495-bba4-503843b64980",
       "data": {
         "version": 7,
         "kind": "module",
@@ -9948,7 +9948,7 @@
       },
       "attachments": {
         "excel": {
-          "family": "20a79ff6-a152-45fa-a553-07c1b1cf666d",
+          "family": "a2c231f8-94bf-4819-aaec-07f96ef8d6aa",
           "name": "未払法人税等",
           "rows": [
             {
@@ -10084,10 +10084,10 @@
       "description": "税引前当期純利益 × 法人税率 ＝ 法人税等。",
       "group": "取引",
       "kind": "module",
-      "family": "543cd973-29f7-45ae-8edb-213223eaeb7f",
+      "family": "6fa5eae5-41d6-4610-9320-db29f5027d75",
       "version": 1,
       "note": "英語版「Income Tax」v4 の日本語版",
-      "versionId": "87ac4b73-95cd-413f-9a5f-dc6b29c9f884",
+      "versionId": "43bef4b5-6ee1-492b-ac41-e74b35aacfc4",
       "data": {
         "version": 7,
         "kind": "module",
@@ -10250,7 +10250,7 @@
       },
       "attachments": {
         "excel": {
-          "family": "543cd973-29f7-45ae-8edb-213223eaeb7f",
+          "family": "6fa5eae5-41d6-4610-9320-db29f5027d75",
           "name": "法人税等",
           "rows": [
             {
@@ -10323,10 +10323,10 @@
       "description": "販管費、その他の収益、その他の費用の入力。",
       "group": "取引",
       "kind": "module",
-      "family": "eba74307-c4eb-4027-a9db-738379acc5e4",
+      "family": "f47cccb5-bb27-4a18-82dc-c2a9e4540e1d",
       "version": 1,
       "note": "英語版「SGA, other」v1 の日本語版",
-      "versionId": "5c80797e-f102-40d9-8a7b-357fc2e216ea",
+      "versionId": "334e8b90-ebe0-4392-be1f-051bddf1ace7",
       "data": {
         "version": 7,
         "kind": "module",
@@ -10400,10 +10400,10 @@
       "description": "定額法の減価償却ブロック（設備投資ごとに縦に並ぶ）。Excel でも素直な式になります。",
       "group": "取引",
       "kind": "module",
-      "family": "81c34101-7769-4ff4-a84e-4f508ed85088",
+      "family": "91bfd0bf-3e69-461f-82f2-40d22cd74d54",
       "version": 1,
       "note": "英語版「Depreciation Block - Straight line」v1 の日本語版",
-      "versionId": "35880487-dbc5-4468-b940-2cec0744a31f",
+      "versionId": "8a29540b-8686-48bf-9e2e-e49b06559cb9",
       "data": {
         "version": 7,
         "kind": "module",
@@ -10631,7 +10631,7 @@
       },
       "attachments": {
         "excel": {
-          "family": "81c34101-7769-4ff4-a84e-4f508ed85088",
+          "family": "91bfd0bf-3e69-461f-82f2-40d22cd74d54",
           "name": "減価償却ブロック（定額法）",
           "rows": [
             {
@@ -10812,10 +10812,10 @@
       "description": "未払配当金の残高推移。",
       "group": "取引",
       "kind": "module",
-      "family": "ab92f1fe-bec5-484e-bc99-2344e330e69e",
+      "family": "3279c7ad-8079-4b3c-900f-b47ce78bf730",
       "version": 1,
       "note": "英語版「Dividend Payable」v1 の日本語版",
-      "versionId": "b7563e8f-438a-4131-9987-8053f993b652",
+      "versionId": "48cce7ed-a786-4217-94d0-f1e48fe27dee",
       "data": {
         "version": 7,
         "kind": "module",
@@ -11266,7 +11266,7 @@
       },
       "attachments": {
         "excel": {
-          "family": "ab92f1fe-bec5-484e-bc99-2344e330e69e",
+          "family": "3279c7ad-8079-4b3c-900f-b47ce78bf730",
           "name": "未払配当金",
           "rows": [
             {
@@ -11402,10 +11402,10 @@
       "description": "インフレ係数：前期の係数 ×（1 ＋ インフレ率）。",
       "group": "ユーティリティ",
       "kind": "module",
-      "family": "e1b2aabb-1683-4062-99d6-8e9f3361f027",
+      "family": "37793aec-9d37-41ba-80eb-4411a7e14fec",
       "version": 1,
       "note": "英語版「Inflator」v2 の日本語版",
-      "versionId": "5577e964-91a3-4933-8e47-91aa9cf4d1c2",
+      "versionId": "9e7c6de2-f832-4260-bdb2-c1158f9df57f",
       "data": {
         "version": 7,
         "kind": "module",
@@ -11603,7 +11603,7 @@
       },
       "attachments": {
         "excel": {
-          "family": "e1b2aabb-1683-4062-99d6-8e9f3361f027",
+          "family": "37793aec-9d37-41ba-80eb-4411a7e14fec",
           "name": "インフレ係数",
           "rows": [
             {
@@ -11654,10 +11654,10 @@
       "description": "販売数量と仕入数量から売上原価を出します。「棚卸資産（移動平均）」ブロックと一緒に使います。",
       "group": "取引",
       "kind": "module",
-      "family": "617d8718-879f-4e1c-b953-523db2c6c270",
+      "family": "0bbecfb2-61a0-46b2-a76e-580c2b9017c7",
       "version": 1,
       "note": "英語版「Revenue GOGS」v2 の日本語版",
-      "versionId": "b8f1da99-0fb6-40b7-9654-80727ade4991",
+      "versionId": "be849e9f-83ce-4eb1-85c9-1231c36d09a3",
       "data": {
         "version": 7,
         "kind": "module",
@@ -11895,7 +11895,7 @@
       },
       "attachments": {
         "excel": {
-          "family": "617d8718-879f-4e1c-b953-523db2c6c270",
+          "family": "0bbecfb2-61a0-46b2-a76e-580c2b9017c7",
           "name": "売上高と売上原価（数量）",
           "rows": [
             {
@@ -12005,10 +12005,10 @@
       "description": "棚卸資産の残高推移（数量と単価、移動平均）。",
       "group": "取引",
       "kind": "module",
-      "family": "e9ff1834-29ba-4bc9-a21d-cc5f2c7db3a8",
+      "family": "95d21aad-54c1-4fdf-90d1-ae973783ffde",
       "version": 1,
       "note": "英語版「Inventory CS」v9 の日本語版",
-      "versionId": "3c563e72-ddd8-4393-b42b-8b017cfeb093",
+      "versionId": "8cd544da-e341-4565-8b89-030c24827622",
       "data": {
         "version": 7,
         "kind": "module",
@@ -12652,10 +12652,10 @@
       "description": "設備投資と減価償却：取得原価と減価償却累計額の残高推移。",
       "group": "取引",
       "kind": "module",
-      "family": "c575633e-01e2-434f-a6f5-4468f55aed64",
+      "family": "8a92d9ff-c431-46b0-be19-875af90fe727",
       "version": 1,
       "note": "英語版「CAPEX Depreciation」v3 の日本語版",
-      "versionId": "45c79130-006f-4481-8501-11c986313e8d",
+      "versionId": "2f184018-fe36-45a5-8d5b-d449488d823b",
       "data": {
         "version": 7,
         "kind": "module",
@@ -13067,7 +13067,7 @@
       },
       "attachments": {
         "excel": {
-          "family": "c575633e-01e2-434f-a6f5-4468f55aed64",
+          "family": "8a92d9ff-c431-46b0-be19-875af90fe727",
           "name": "設備投資と減価償却",
           "rows": [
             {
@@ -13218,10 +13218,10 @@
       "description": "資本金の残高推移：出資と自己株式の取得。",
       "group": "取引",
       "kind": "module",
-      "family": "d680aa7e-f830-481a-bd38-68972313f1aa",
+      "family": "9231784b-185d-446f-9f30-ada1affb949b",
       "version": 1,
       "note": "英語版「PIC」v1 の日本語版",
-      "versionId": "86446b3a-f1b5-4be1-b0f9-29b7398b7930",
+      "versionId": "8262694a-58f8-4b66-9a03-80f52ff3445d",
       "data": {
         "version": 7,
         "kind": "module",
@@ -13394,7 +13394,7 @@
       },
       "attachments": {
         "excel": {
-          "family": "d680aa7e-f830-481a-bd38-68972313f1aa",
+          "family": "9231784b-185d-446f-9f30-ada1affb949b",
           "name": "資本金",
           "rows": [
             {
@@ -13484,10 +13484,10 @@
       "description": "配当：当期純利益（0 以上）× 配当性向。",
       "group": "取引",
       "kind": "module",
-      "family": "0ff12b5b-c9d3-40d6-a354-6ec5286f3219",
+      "family": "58b8b96f-ece9-4179-8afc-ab10a02abf06",
       "version": 1,
       "note": "英語版「Dividend payout」v4 の日本語版",
-      "versionId": "480b5bd6-ba48-4669-84d3-53a68330ecff",
+      "versionId": "8e3e685d-2b14-48f5-b2a1-0557c672b4ec",
       "data": {
         "version": 7,
         "kind": "module",
@@ -13676,7 +13676,7 @@
       },
       "attachments": {
         "excel": {
-          "family": "0ff12b5b-c9d3-40d6-a354-6ec5286f3219",
+          "family": "58b8b96f-ece9-4179-8afc-ab10a02abf06",
           "name": "配当",
           "rows": [
             {
@@ -13749,20 +13749,20 @@
       "description": "貸借対照表と、その貸借が一致するかの検証。",
       "group": "財務諸表",
       "kind": "recipe",
-      "family": "7dbc859e-19ae-47db-95f3-460b7e29d130",
+      "family": "1ef3fcd2-be1b-4d06-a0d2-f9a04254266e",
       "version": 1,
       "note": "英語版「BS + Audit」の日本語版",
-      "versionId": "ccb6c0fd-75a7-424b-a93f-8e799eed02a2",
+      "versionId": "b8c0876f-1ee7-4f18-9e36-1c7d025a67ed",
       "data": {
         "kind": "recipe",
         "parts": [
           {
-            "family": "cfe3a5a6-964f-4c2b-a087-aca1a63cb43a",
+            "family": "57a5ae4c-0dc7-4d56-add7-57f1e97b6605",
             "version": "latest",
             "name": "貸借対照表"
           },
           {
-            "family": "f883b47c-4232-459b-9801-84654e99b160",
+            "family": "083e37a1-5b4a-4833-8a54-c44dc2eeed5d",
             "version": "latest",
             "name": "貸借対照表の検証"
           }
@@ -13774,25 +13774,25 @@
       "description": "売上高、売掛金、期間の日数をまとめて入れるレシピ。",
       "group": "取引",
       "kind": "recipe",
-      "family": "684ffed6-3383-48fa-9dbf-4e0c27e42578",
+      "family": "9954fed5-1455-4e10-80e1-7b04638704ee",
       "version": 1,
       "note": "英語版「Revenue AR」の日本語版",
-      "versionId": "24b2ef28-7565-4fe5-a4f0-bb1622e34602",
+      "versionId": "bc1698fd-9f53-4a87-96df-f9808e6ceb05",
       "data": {
         "kind": "recipe",
         "parts": [
           {
-            "family": "88aa5fd6-6ffa-48e3-a0e8-6aa8e7a89407",
+            "family": "63f0b891-2399-4351-bfc6-c16f6780b7ce",
             "version": "latest",
             "name": "売上高"
           },
           {
-            "family": "d1a14a36-5110-4b7b-8c91-96234486316f",
+            "family": "947afc51-9c2f-4e6b-9e9e-fd4f17c09b1e",
             "version": "latest",
             "name": "売掛金"
           },
           {
-            "family": "bbaddf03-e3e2-4437-8eb1-57f25784b564",
+            "family": "2d7cd4a7-bd58-4eea-9a24-8be9f7ead799",
             "version": "latest",
             "name": "期間の日数"
           }
@@ -13804,25 +13804,25 @@
       "description": "売上原価と棚卸資産をまとめて入れるレシピ。",
       "group": "取引",
       "kind": "recipe",
-      "family": "72bbf247-c945-45b5-a84f-3582c7b8954a",
+      "family": "b4c6e527-e7ec-4571-b5ed-0de8049fc951",
       "version": 1,
       "note": "英語版「COGS INV」の日本語版",
-      "versionId": "a618aa9f-cdf8-47a0-a1d3-758fd384736e",
+      "versionId": "35973d31-7ef9-4def-93f2-ece5abb543de",
       "data": {
         "kind": "recipe",
         "parts": [
           {
-            "family": "0532fea5-8128-45a6-98eb-34e8a229ad7d",
+            "family": "ea3fb83b-071f-4adc-b67b-5ddef2afcddf",
             "version": "latest",
             "name": "売上原価"
           },
           {
-            "family": "40efab76-dad7-4275-93c0-8e5a23605538",
+            "family": "564085a2-b9df-4ea0-b6b0-9dfb40815f87",
             "version": "latest",
             "name": "棚卸資産"
           },
           {
-            "family": "bbaddf03-e3e2-4437-8eb1-57f25784b564",
+            "family": "2d7cd4a7-bd58-4eea-9a24-8be9f7ead799",
             "version": "latest",
             "name": "期間の日数"
           }
@@ -13834,30 +13834,30 @@
       "description": "売上原価、買掛金、棚卸資産をまとめて入れるレシピ。",
       "group": "取引",
       "kind": "recipe",
-      "family": "fede0709-3280-4eee-a10e-868277c50df7",
+      "family": "c658cfac-c6ac-4a0f-9902-0154479edd9b",
       "version": 1,
       "note": "英語版「COGS AP INV」の日本語版",
-      "versionId": "5f717eb4-c520-4a10-a3cc-91ba718056cd",
+      "versionId": "16122b97-cc59-4d96-aa7b-470b78584a59",
       "data": {
         "kind": "recipe",
         "parts": [
           {
-            "family": "0532fea5-8128-45a6-98eb-34e8a229ad7d",
+            "family": "ea3fb83b-071f-4adc-b67b-5ddef2afcddf",
             "version": "latest",
             "name": "売上原価"
           },
           {
-            "family": "59dd3677-d7b5-4113-966d-39bb57edbcf4",
+            "family": "f4b8bf43-6007-473c-b84e-16b4043b8c41",
             "version": "latest",
             "name": "買掛金"
           },
           {
-            "family": "40efab76-dad7-4275-93c0-8e5a23605538",
+            "family": "564085a2-b9df-4ea0-b6b0-9dfb40815f87",
             "version": "latest",
             "name": "棚卸資産"
           },
           {
-            "family": "bbaddf03-e3e2-4437-8eb1-57f25784b564",
+            "family": "2d7cd4a7-bd58-4eea-9a24-8be9f7ead799",
             "version": "latest",
             "name": "期間の日数"
           }
@@ -13869,55 +13869,55 @@
       "description": "損益計算書、貸借対照表、キャッシュ・フロー計算書と、それを動かす仕組み（利益剰余金、ウォーターフォール、当座借越、検証）をまとめて入れるレシピ。",
       "group": "財務諸表",
       "kind": "recipe",
-      "family": "76c00cb7-9c9e-4097-993c-19d12fe48469",
+      "family": "d23f5661-2de1-4639-8ef3-1432e83a2ba5",
       "version": 1,
       "note": "英語版「Three Statements」の日本語版",
-      "versionId": "8b018c0f-9653-4424-b5d1-82e058de0618",
+      "versionId": "db025a71-b888-4fcb-ac8c-1807e2c6f8c8",
       "data": {
         "kind": "recipe",
         "parts": [
           {
-            "family": "7520b3f4-c0f0-49f9-852d-ed48a75c432d",
+            "family": "6a7cd444-7b6b-475c-8fe2-f6e61643a1fc",
             "version": "latest",
             "name": "損益計算書"
           },
           {
-            "family": "cfe3a5a6-964f-4c2b-a087-aca1a63cb43a",
+            "family": "57a5ae4c-0dc7-4d56-add7-57f1e97b6605",
             "version": "latest",
             "name": "貸借対照表"
           },
           {
-            "family": "fb757e73-5ade-4628-beaa-2625f4d35d97",
+            "family": "c4392c57-a9f7-4bad-8f97-927e455b4e24",
             "version": "latest",
             "name": "キャッシュ・フロー計算書"
           },
           {
-            "family": "9e48f1a6-b9d2-4b33-bf5f-f1b2e589a5c5",
+            "family": "5666d479-b4cb-4e43-8e12-b4bc6411d103",
             "version": "latest",
             "name": "利益剰余金"
           },
           {
-            "family": "70888f08-f3ce-4dc9-bc02-977d113f2f63",
+            "family": "7f105f81-bfd1-49e5-a4a4-33a3baacb136",
             "version": "latest",
             "name": "キャッシュ・ウォーターフォール"
           },
           {
-            "family": "bb32d7f7-e033-45b5-b107-f81bd0e39e8e",
+            "family": "a3bdfcd3-2a8c-4fda-a1c3-d2e219f69a1b",
             "version": "latest",
             "name": "当座借越"
           },
           {
-            "family": "f883b47c-4232-459b-9801-84654e99b160",
+            "family": "083e37a1-5b4a-4833-8a54-c44dc2eeed5d",
             "version": "latest",
             "name": "貸借対照表の検証"
           },
           {
-            "family": "a08d1afd-a7c7-49ef-a0ca-2683f6376e5b",
+            "family": "2d656a91-3fc5-4a2c-af9e-2a658d48e2c2",
             "version": "latest",
             "name": "現金の検証"
           },
           {
-            "family": "6def1a12-5f93-4f2b-8503-531761842d45",
+            "family": "de5935a0-57a1-4fe9-9d6d-06bfe4e1ab42",
             "version": "latest",
             "name": "許容誤差"
           }
@@ -13929,20 +13929,20 @@
       "description": "売上原価と買掛金をまとめて入れるレシピ。",
       "group": "取引",
       "kind": "recipe",
-      "family": "7daed0b7-c446-4ba1-b49d-47bf2203f2d6",
+      "family": "ba8c7969-0817-4a0c-b8e4-684bbe35b7d3",
       "version": 1,
       "note": "英語版「COGS AP」の日本語版",
-      "versionId": "5257484c-8279-4278-b1cc-b3b573581ce1",
+      "versionId": "f67b4e8c-58f3-456a-b94b-0964a556b0cd",
       "data": {
         "kind": "recipe",
         "parts": [
           {
-            "family": "0532fea5-8128-45a6-98eb-34e8a229ad7d",
+            "family": "ea3fb83b-071f-4adc-b67b-5ddef2afcddf",
             "version": "latest",
             "name": "売上原価"
           },
           {
-            "family": "59dd3677-d7b5-4113-966d-39bb57edbcf4",
+            "family": "f4b8bf43-6007-473c-b84e-16b4043b8c41",
             "version": "latest",
             "name": "買掛金"
           }
@@ -13954,10 +13954,10 @@
       "description": "財務三表と取引モジュールをつないだサンプルモデル。\n\n修正：減価償却費が営業利益の前に足し戻され、利益を減らしていませんでした。EBITDA で減価償却費を足し戻さず、営業利益 ＝ EBITDA − 減価償却費 です。\n\n各キャンバスは英語版のテンプレートとのリンクを外してあり、このモデルだけで動きます（古い版をもとにした見本のため）。テンプレートから更新しても英語に戻ることはありません。",
       "group": "サンプルモデル",
       "kind": "system",
-      "family": "67fbb2b7-3a0e-4c41-8205-7ba0c99163c8",
+      "family": "dbe1a74a-9a28-4a4c-bc86-51bd42e09cb9",
       "version": 1,
       "note": "英語版「Sample Model」v5 の日本語版。修正：減価償却費が営業利益の前に足し戻され、利益を減らしていませんでした。EBITDA で減価償却費を足し戻さず、営業利益 ＝ EBITDA − 減価償却費 です。",
-      "versionId": "cfdfde39-451c-4de1-8549-2ffec905335b",
+      "versionId": "4c92a37e-0011-4f28-86e3-29b3afaf21bc",
       "data": {
         "version": 9,
         "kind": "system",
@@ -22746,5 +22746,66 @@
       }
     }
   ],
-  "functions": []
+  "functions": [
+    {
+      "family": "f9562bd4-051d-476c-932c-bfb007fb1456",
+      "version": 1,
+      "versionId": "e4e2428f-061c-4f21-998c-83eedf4495cc",
+      "text": "Negatize(Number) = -1 * Number",
+      "description": "Flip sign by x -1",
+      "note": "",
+      "calls": [],
+      "origin": {
+        "packId": "fa1ef5cf-fec3-48f4-b880-884d443898bf",
+        "packTitle": "Three-Statement Model v02",
+        "author": "TRMTTM",
+        "licence": "CC-BY-4.0"
+      }
+    },
+    {
+      "family": "1450d9b3-f118-4ec2-8586-8659d25181d9",
+      "version": 1,
+      "versionId": "bb7c8b91-b5d9-4d4c-b412-ab0b6d42c57d",
+      "text": "FillNegative(Input) = -min(0, Input)",
+      "description": "",
+      "note": "",
+      "calls": [],
+      "origin": {
+        "packId": "fa1ef5cf-fec3-48f4-b880-884d443898bf",
+        "packTitle": "Three-Statement Model v02",
+        "author": "TRMTTM",
+        "licence": "CC-BY-4.0"
+      }
+    },
+    {
+      "family": "cca66bcd-1265-4630-b0be-330c6aa6f5c1",
+      "version": 2,
+      "versionId": "c2312380-619d-4fac-a4bb-49dfb9ae835a",
+      "text": "Inflaiton(Period, PriorRate, InflationRate) = if(Period = 1, 1, PriorRate) * (1 + InflationRate)",
+      "description": "",
+      "note": "",
+      "calls": [],
+      "origin": {
+        "packId": "fa1ef5cf-fec3-48f4-b880-884d443898bf",
+        "packTitle": "Three-Statement Model v02",
+        "author": "TRMTTM",
+        "licence": "CC-BY-4.0"
+      }
+    },
+    {
+      "family": "74a08cb1-1225-4ce0-86ef-e9da80dd6dc2",
+      "version": 1,
+      "versionId": "b9f6e580-3bce-491e-8898-1240bd5a666f",
+      "text": "Positive (input) = max(input,0)",
+      "description": "Zero or Positive",
+      "note": "",
+      "calls": [],
+      "origin": {
+        "packId": "fa1ef5cf-fec3-48f4-b880-884d443898bf",
+        "packTitle": "Three-Statement Model v02",
+        "author": "TRMTTM",
+        "licence": "CC-BY-4.0"
+      }
+    }
+  ]
 }
