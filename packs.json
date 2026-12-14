@@ -152,6 +152,16 @@
         "bb7c8b91-b5d9-4d4c-b412-ab0b6d42c57d"
       ]
     },
+    "8e323600-9159-4b4c-8ba1-07e46f06bc5c": {
+      "accountId": 333327860,
+      "account": "taroyamakatrmttm-star",
+      "added": "2026-12-14",
+      "sha256": "2dd678e80c8f671966e7c6c497d45b9100070d492abfab783db371147cbc9274",
+      "versions": [
+        "bd61abcf-b589-4285-97f6-32800233e9fd",
+        "3e2ae8b0-916c-4957-ab1c-3288ae8745fe"
+      ]
+    },
     "c526c522-a94f-4c62-8c03-add8dfc7444d": {
       "accountId": 333327860,
       "account": "taroyamakatrmttm-star",
@@ -180,6 +190,16 @@
         "27249e3c-e52a-4737-856f-3bfe4664969d",
         "841428c1-2490-42d8-a145-d14d839fdc2c",
         "2a6de0c2-c955-4206-8de8-f3a8fbb3940a"
+      ]
+    },
+    "d05e0bfe-1705-4ffe-9155-2fa305caff24": {
+      "accountId": 333327860,
+      "account": "taroyamakatrmttm-star",
+      "added": "2026-12-14",
+      "sha256": "1929a0b59ccf92042dd4b3df31d47a2e191819fef18421a41465b879460545f2",
+      "versions": [
+        "be5055bb-f37f-445e-8ae0-4fbfa4bf791d",
+        "7767083f-4555-4f6a-b116-94f6ee1d951e"
       ]
     },
     "dab0e7a7-139e-430d-bff6-6dc405066113": {
