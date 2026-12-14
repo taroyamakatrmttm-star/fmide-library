@@ -1,0 +1,1424 @@
+{
+  "kind": "fmIDE-library-pack",
+  "version": 5,
+  "pack": {
+    "id": "8e323600-9159-4b4c-8ba1-07e46f06bc5c",
+    "title": "Valuation and deals: layout fix",
+    "author": "TRMTTM",
+    "licence": "CC-BY-4.0",
+    "description": "New versions of WACC and Unlevered Free Cash Flow from Valuation and deals, with the same model: their Excel layout no longer shows the \"To other modules\" heading a second time, empty, at the end of the tab. Recipes and sample models that use their latest versions pick them up.",
+    "tags": [
+      "valuation",
+      "dcf",
+      "wacc",
+      "free cash flow",
+      "excel layout"
+    ],
+    "created": "2026-12-14"
+  },
+  "templates": [
+    {
+      "name": "WACC",
+      "description": "The discount rate for a whole business: the weighted average cost of capital. The cost of equity comes from the capital asset pricing model (risk-free rate + beta × equity risk premium); the cost of debt is after tax, as interest lowers tax; each is weighted by the market value of equity and of debt. Feeds the Discount Factors and NPV and the Terminal Value modules.\n\nWhat each rectangle is\nRisk-free rate: The yield on government bonds, the return with no risk.\nBeta: How much the company's shares move with the market: 1 = as much as the market.\nEquity risk premium: The extra return investors want for holding shares rather than government bonds.\nPre-tax cost of debt: The interest rate the company pays on new borrowing.\nTax rate: The tax rate interest saves.\nEquity value: The market value of the shares.\nDebt value: The market value of the debt (close to what is owed).\nCost of equity: The return shareholders expect (CAPM).\nAfter-tax cost of debt: What debt costs once the tax saved on interest is counted.\nTotal capital: Equity and debt together.\nEquity weight: The share of the business financed by equity.\nDebt weight: The share financed by debt.\nWACC: The weighted average cost of capital: the rate to discount free cash flow at.",
+      "group": "Valuation",
+      "kind": "module",
+      "family": "6466f472-3695-4f0f-96f2-2b92220bb503",
+      "version": 2,
+      "note": "Excel layout: the empty second 'To other modules' heading removed.",
+      "versionId": "bd61abcf-b589-4285-97f6-32800233e9fd",
+      "data": {
+        "version": 7,
+        "kind": "module",
+        "name": "WACC",
+        "selfCanvasId": "c2",
+        "nextId": 85,
+        "nodes": [
+          {
+            "id": "n19",
+            "type": "value",
+            "x": 40,
+            "y": 40,
+            "w": 170,
+            "h": 64,
+            "text": "Risk-free rate\n0.04\n%",
+            "plugs": [],
+            "style": {
+              "numberFormat": {
+                "kind": "percent",
+                "decimals": 1
+              }
+            }
+          },
+          {
+            "id": "n20",
+            "type": "value",
+            "x": 40,
+            "y": 130,
+            "w": 170,
+            "h": 64,
+            "text": "Beta\n1.2\nratio",
+            "plugs": [],
+            "style": {
+              "numberFormat": {
+                "kind": "number",
+                "decimals": 2
+              }
+            }
+          },
+          {
+            "id": "n21",
+            "type": "value",
+            "x": 40,
+            "y": 220,
+            "w": 170,
+            "h": 64,
+            "text": "Equity risk premium\n0.05\n%",
+            "plugs": [],
+            "style": {
+              "numberFormat": {
+                "kind": "percent",
+                "decimals": 1
+              }
+            }
+          },
+          {
+            "id": "n22",
+            "type": "value",
+            "x": 40,
+            "y": 310,
+            "w": 170,
+            "h": 64,
+            "text": "Pre-tax cost of debt\n0.06\n%",
+            "plugs": [],
+            "style": {
+              "numberFormat": {
+                "kind": "percent",
+                "decimals": 1
+              }
+            }
+          },
+          {
+            "id": "n23",
+            "type": "value",
+            "x": 40,
+            "y": 400,
+            "w": 170,
+            "h": 64,
+            "text": "Tax rate\n0.25\n%",
+            "plugs": [],
+            "style": {
+              "numberFormat": {
+                "kind": "percent",
+                "decimals": 1
+              }
+            }
+          },
+          {
+            "id": "n24",
+            "type": "value",
+            "x": 40,
+            "y": 490,
+            "w": 170,
+            "h": 64,
+            "text": "Equity value\n600\namount",
+            "plugs": []
+          },
+          {
+            "id": "n25",
+            "type": "value",
+            "x": 40,
+            "y": 580,
+            "w": 170,
+            "h": 64,
+            "text": "Debt value\n400\namount",
+            "plugs": []
+          },
+          {
+            "id": "n26",
+            "type": "value",
+            "x": 40,
+            "y": 670,
+            "w": 170,
+            "h": 64,
+            "text": "Const 1\n1",
+            "plugs": []
+          },
+          {
+            "id": "n27",
+            "type": "value",
+            "x": 920,
+            "y": 40,
+            "w": 170,
+            "h": 64,
+            "text": "Cost of equity\n0\n%",
+            "plugs": [],
+            "style": {
+              "numberFormat": {
+                "kind": "percent",
+                "decimals": 1
+              }
+            }
+          },
+          {
+            "id": "n28",
+            "type": "operator",
+            "x": 810,
+            "y": 44,
+            "w": 56,
+            "h": 56,
+            "text": "+",
+            "socket": ""
+          },
+          {
+            "id": "n29",
+            "type": "operator",
+            "x": 600,
+            "y": 128,
+            "w": 56,
+            "h": 56,
+            "text": "×",
+            "socket": ""
+          },
+          {
+            "id": "n30",
+            "type": "value",
+            "x": 920,
+            "y": 308,
+            "w": 170,
+            "h": 64,
+            "text": "After-tax cost of debt\n0\n%",
+            "plugs": [],
+            "style": {
+              "numberFormat": {
+                "kind": "percent",
+                "decimals": 1
+              }
+            }
+          },
+          {
+            "id": "n31",
+            "type": "operator",
+            "x": 810,
+            "y": 312,
+            "w": 56,
+            "h": 56,
+            "text": "×",
+            "socket": ""
+          },
+          {
+            "id": "n32",
+            "type": "operator",
+            "x": 600,
+            "y": 396,
+            "w": 56,
+            "h": 56,
+            "text": "−",
+            "socket": ""
+          },
+          {
+            "id": "n33",
+            "type": "value",
+            "x": 920,
+            "y": 576,
+            "w": 170,
+            "h": 64,
+            "text": "Total capital\n0\namount",
+            "plugs": []
+          },
+          {
+            "id": "n34",
+            "type": "operator",
+            "x": 810,
+            "y": 580,
+            "w": 56,
+            "h": 56,
+            "text": "+",
+            "socket": ""
+          },
+          {
+            "id": "n35",
+            "type": "value",
+            "x": 920,
+            "y": 760,
+            "w": 170,
+            "h": 64,
+            "text": "Equity weight\n0\n%",
+            "plugs": [],
+            "style": {
+              "numberFormat": {
+                "kind": "percent",
+                "decimals": 1
+              }
+            }
+          },
+          {
+            "id": "n36",
+            "type": "operator",
+            "x": 810,
+            "y": 764,
+            "w": 56,
+            "h": 56,
+            "text": "÷",
+            "socket": ""
+          },
+          {
+            "id": "n37",
+            "type": "value",
+            "x": 920,
+            "y": 944,
+            "w": 170,
+            "h": 64,
+            "text": "Debt weight\n0\n%",
+            "plugs": [],
+            "style": {
+              "numberFormat": {
+                "kind": "percent",
+                "decimals": 1
+              }
+            }
+          },
+          {
+            "id": "n38",
+            "type": "operator",
+            "x": 810,
+            "y": 948,
+            "w": 56,
+            "h": 56,
+            "text": "÷",
+            "socket": ""
+          },
+          {
+            "id": "n39",
+            "type": "value",
+            "x": 920,
+            "y": 1128,
+            "w": 170,
+            "h": 64,
+            "text": "WACC\n0\n%",
+            "plugs": [
+              "to Discount rate"
+            ],
+            "style": {
+              "numberFormat": {
+                "kind": "percent",
+                "decimals": 1
+              }
+            }
+          },
+          {
+            "id": "n40",
+            "type": "operator",
+            "x": 810,
+            "y": 1132,
+            "w": 56,
+            "h": 56,
+            "text": "+",
+            "socket": ""
+          },
+          {
+            "id": "n41",
+            "type": "operator",
+            "x": 600,
+            "y": 1132,
+            "w": 56,
+            "h": 56,
+            "text": "×",
+            "socket": ""
+          },
+          {
+            "id": "n42",
+            "type": "operator",
+            "x": 600,
+            "y": 1300,
+            "w": 56,
+            "h": 56,
+            "text": "×",
+            "socket": ""
+          },
+          {
+            "id": "n43",
+            "type": "alias",
+            "x": 500,
+            "y": 40,
+            "w": 170,
+            "h": 64,
+            "sourceCanvasId": "c2",
+            "sourceNodeId": "n19",
+            "plugs": []
+          },
+          {
+            "id": "n44",
+            "type": "alias",
+            "x": 290,
+            "y": 124,
+            "w": 170,
+            "h": 64,
+            "sourceCanvasId": "c2",
+            "sourceNodeId": "n20",
+            "plugs": []
+          },
+          {
+            "id": "n45",
+            "type": "alias",
+            "x": 290,
+            "y": 208,
+            "w": 170,
+            "h": 64,
+            "sourceCanvasId": "c2",
+            "sourceNodeId": "n21",
+            "plugs": []
+          },
+          {
+            "id": "n46",
+            "type": "alias",
+            "x": 500,
+            "y": 308,
+            "w": 170,
+            "h": 64,
+            "sourceCanvasId": "c2",
+            "sourceNodeId": "n22",
+            "plugs": []
+          },
+          {
+            "id": "n47",
+            "type": "alias",
+            "x": 320,
+            "y": 392,
+            "w": 170,
+            "h": 64,
+            "sourceCanvasId": "c2",
+            "sourceNodeId": "n26",
+            "plugs": []
+          },
+          {
+            "id": "n48",
+            "type": "alias",
+            "x": 334,
+            "y": 476,
+            "w": 170,
+            "h": 64,
+            "sourceCanvasId": "c2",
+            "sourceNodeId": "n23",
+            "plugs": []
+          },
+          {
+            "id": "n49",
+            "type": "alias",
+            "x": 500,
+            "y": 576,
+            "w": 170,
+            "h": 64,
+            "sourceCanvasId": "c2",
+            "sourceNodeId": "n24",
+            "plugs": []
+          },
+          {
+            "id": "n50",
+            "type": "alias",
+            "x": 500,
+            "y": 660,
+            "w": 170,
+            "h": 64,
+            "sourceCanvasId": "c2",
+            "sourceNodeId": "n25",
+            "plugs": []
+          },
+          {
+            "id": "n51",
+            "type": "alias",
+            "x": 530,
+            "y": 760,
+            "w": 170,
+            "h": 64,
+            "sourceCanvasId": "c2",
+            "sourceNodeId": "n24",
+            "plugs": []
+          },
+          {
+            "id": "n52",
+            "type": "alias",
+            "x": 544,
+            "y": 844,
+            "w": 170,
+            "h": 64,
+            "sourceCanvasId": "c2",
+            "sourceNodeId": "n33",
+            "plugs": []
+          },
+          {
+            "id": "n53",
+            "type": "alias",
+            "x": 530,
+            "y": 944,
+            "w": 170,
+            "h": 64,
+            "sourceCanvasId": "c2",
+            "sourceNodeId": "n25",
+            "plugs": []
+          },
+          {
+            "id": "n54",
+            "type": "alias",
+            "x": 544,
+            "y": 1028,
+            "w": 170,
+            "h": 64,
+            "sourceCanvasId": "c2",
+            "sourceNodeId": "n33",
+            "plugs": []
+          },
+          {
+            "id": "n55",
+            "type": "alias",
+            "x": 290,
+            "y": 1128,
+            "w": 170,
+            "h": 64,
+            "sourceCanvasId": "c2",
+            "sourceNodeId": "n35",
+            "plugs": []
+          },
+          {
+            "id": "n56",
+            "type": "alias",
+            "x": 290,
+            "y": 1212,
+            "w": 170,
+            "h": 64,
+            "sourceCanvasId": "c2",
+            "sourceNodeId": "n27",
+            "plugs": []
+          },
+          {
+            "id": "n57",
+            "type": "alias",
+            "x": 290,
+            "y": 1296,
+            "w": 170,
+            "h": 64,
+            "sourceCanvasId": "c2",
+            "sourceNodeId": "n37",
+            "plugs": []
+          },
+          {
+            "id": "n58",
+            "type": "alias",
+            "x": 290,
+            "y": 1380,
+            "w": 170,
+            "h": 64,
+            "sourceCanvasId": "c2",
+            "sourceNodeId": "n30",
+            "plugs": []
+          }
+        ],
+        "edges": [
+          {
+            "id": "e59",
+            "from": "n43",
+            "to": "n28"
+          },
+          {
+            "id": "e60",
+            "from": "n44",
+            "to": "n29"
+          },
+          {
+            "id": "e61",
+            "from": "n45",
+            "to": "n29"
+          },
+          {
+            "id": "e62",
+            "from": "n29",
+            "to": "n28"
+          },
+          {
+            "id": "e63",
+            "from": "n28",
+            "to": "n27"
+          },
+          {
+            "id": "e64",
+            "from": "n46",
+            "to": "n31"
+          },
+          {
+            "id": "e65",
+            "from": "n47",
+            "to": "n32"
+          },
+          {
+            "id": "e66",
+            "from": "n48",
+            "to": "n32"
+          },
+          {
+            "id": "e67",
+            "from": "n32",
+            "to": "n31"
+          },
+          {
+            "id": "e68",
+            "from": "n31",
+            "to": "n30"
+          },
+          {
+            "id": "e69",
+            "from": "n49",
+            "to": "n34"
+          },
+          {
+            "id": "e70",
+            "from": "n50",
+            "to": "n34"
+          },
+          {
+            "id": "e71",
+            "from": "n34",
+            "to": "n33"
+          },
+          {
+            "id": "e72",
+            "from": "n51",
+            "to": "n36"
+          },
+          {
+            "id": "e73",
+            "from": "n52",
+            "to": "n36"
+          },
+          {
+            "id": "e74",
+            "from": "n36",
+            "to": "n35"
+          },
+          {
+            "id": "e75",
+            "from": "n53",
+            "to": "n38"
+          },
+          {
+            "id": "e76",
+            "from": "n54",
+            "to": "n38"
+          },
+          {
+            "id": "e77",
+            "from": "n38",
+            "to": "n37"
+          },
+          {
+            "id": "e78",
+            "from": "n55",
+            "to": "n41"
+          },
+          {
+            "id": "e79",
+            "from": "n56",
+            "to": "n41"
+          },
+          {
+            "id": "e80",
+            "from": "n41",
+            "to": "n40"
+          },
+          {
+            "id": "e81",
+            "from": "n57",
+            "to": "n42"
+          },
+          {
+            "id": "e82",
+            "from": "n58",
+            "to": "n42"
+          },
+          {
+            "id": "e83",
+            "from": "n42",
+            "to": "n40"
+          },
+          {
+            "id": "e84",
+            "from": "n40",
+            "to": "n39"
+          }
+        ]
+      },
+      "attachments": {
+        "excel": {
+          "family": "6466f472-3695-4f0f-96f2-2b92220bb503",
+          "name": "WACC",
+          "rows": [
+            {
+              "name": "risk-free rate",
+              "section": "input",
+              "include": true,
+              "constant": false
+            },
+            {
+              "name": "beta",
+              "section": "input",
+              "include": true,
+              "constant": false
+            },
+            {
+              "name": "equity risk premium",
+              "section": "input",
+              "include": true,
+              "constant": false
+            },
+            {
+              "name": "pre-tax cost of debt",
+              "section": "input",
+              "include": true,
+              "constant": false
+            },
+            {
+              "name": "tax rate",
+              "section": "input",
+              "include": true,
+              "constant": false
+            },
+            {
+              "name": "equity value",
+              "section": "input",
+              "include": true,
+              "constant": false
+            },
+            {
+              "name": "debt value",
+              "section": "input",
+              "include": true,
+              "constant": false
+            },
+            {
+              "name": "cost of equity",
+              "section": "calc",
+              "include": true,
+              "constant": false
+            },
+            {
+              "name": "after-tax cost of debt",
+              "section": "calc",
+              "include": true,
+              "constant": false
+            },
+            {
+              "name": "total capital",
+              "section": "calc",
+              "include": true,
+              "constant": false,
+              "style": {
+                "fill": null,
+                "font": {
+                  "weight": "700"
+                },
+                "border": {
+                  "style": "solid",
+                  "color": "#94a3b8",
+                  "sides": [
+                    "top"
+                  ]
+                }
+              }
+            },
+            {
+              "name": "equity weight",
+              "section": "calc",
+              "include": true,
+              "constant": false
+            },
+            {
+              "name": "debt weight",
+              "section": "calc",
+              "include": true,
+              "constant": false
+            },
+            {
+              "name": "wacc",
+              "section": "output",
+              "include": true,
+              "constant": false,
+              "indent": 1
+            },
+            {
+              "name": "const 1",
+              "section": "input",
+              "include": true,
+              "constant": true
+            }
+          ],
+          "customs": [
+            {
+              "label": "To other modules",
+              "section": "output",
+              "showPeriodLabels": false,
+              "style": {
+                "fill": null,
+                "font": {
+                  "weight": "700"
+                },
+                "border": {
+                  "style": "none"
+                }
+              }
+            },
+            {
+              "label": "Inputs",
+              "section": "input",
+              "showPeriodLabels": false,
+              "style": {
+                "fill": null,
+                "font": {
+                  "weight": "700"
+                },
+                "border": {
+                  "style": "none"
+                }
+              }
+            },
+            {
+              "label": "",
+              "section": "calc",
+              "showPeriodLabels": false
+            },
+            {
+              "label": "Calculations",
+              "section": "calc",
+              "showPeriodLabels": false,
+              "style": {
+                "fill": null,
+                "font": {
+                  "weight": "700"
+                },
+                "border": {
+                  "style": "none"
+                }
+              }
+            },
+            {
+              "label": "",
+              "section": "output",
+              "showPeriodLabels": false
+            }
+          ],
+          "sectioned": [
+            "c1",
+            "r0",
+            "r1",
+            "r2",
+            "r3",
+            "r4",
+            "r5",
+            "r6",
+            "c2",
+            "c3",
+            "r7",
+            "r8",
+            "r9",
+            "r10",
+            "r11",
+            "c4",
+            "c0",
+            "r12"
+          ],
+          "flat": [
+            "c1",
+            "r0",
+            "r1",
+            "r2",
+            "r3",
+            "r4",
+            "r5",
+            "r6",
+            "c2",
+            "c3",
+            "r7",
+            "r8",
+            "r9",
+            "r10",
+            "r11",
+            "c4",
+            "c0",
+            "r12"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Unlevered Free Cash Flow",
+      "description": "The cash the business makes for lenders and owners together, before any financing: operating profit less the tax on it (NOPAT), plus depreciation and amortisation (no cash is paid for them), less capital expenditure and the cash tied up in working capital. Interest is left out, as the discount rate (WACC) already counts the cost of debt. With the Three Statements recipe each input is a link to the statements. Feeds the Discount Factors and NPV and the Terminal Value modules.\n\nWhat each rectangle is\nEBIT: Operating profit, after depreciation. With the Three Statements recipe, a link to the income statement.\nTax rate: The tax rate on operating profit.\nDepreciation and amortisation: Depreciation and amortisation, added back. With the Three Statements recipe, a link to the income statement.\nCapital expenditure: Cash spent on fixed assets (negative). With the Three Statements recipe, a link to the cash flow statement.\nChange in working capital: The cash effect of working capital (negative when more is tied up). With the Three Statements recipe, a link to the cash flow statement.\nTax on EBIT: The tax the business would pay with no debt.\nNOPAT: Net operating profit after tax.\nEBITDA: Operating profit before depreciation, for the exit multiple.\nFree cash flow: Unlevered free cash flow: the cash for lenders and owners.",
+      "group": "Valuation",
+      "kind": "module",
+      "family": "3e0f9140-b16f-49db-800e-0f2cebf625ba",
+      "version": 2,
+      "note": "Excel layout: the empty second 'To other modules' heading removed.",
+      "versionId": "3e2ae8b0-916c-4957-ab1c-3288ae8745fe",
+      "data": {
+        "version": 7,
+        "kind": "module",
+        "name": "Unlevered Free Cash Flow",
+        "selfCanvasId": "c5",
+        "nextId": 196,
+        "nodes": [
+          {
+            "id": "n151",
+            "type": "value",
+            "x": 130,
+            "y": 40,
+            "w": 170,
+            "h": 64,
+            "text": "EBIT\n150\namount",
+            "plugs": [],
+            "periodValues": [
+              150,
+              175,
+              200,
+              225,
+              250
+            ],
+            "periodValuesRange": {
+              "min": 0,
+              "max": 250
+            }
+          },
+          {
+            "id": "n152",
+            "type": "operator",
+            "x": 40,
+            "y": 44,
+            "w": 56,
+            "h": 56,
+            "text": "+",
+            "socket": "to EBIT"
+          },
+          {
+            "id": "n153",
+            "type": "value",
+            "x": 40,
+            "y": 130,
+            "w": 170,
+            "h": 64,
+            "text": "Tax rate\n0.25\n%",
+            "plugs": [],
+            "style": {
+              "numberFormat": {
+                "kind": "percent",
+                "decimals": 1
+              }
+            }
+          },
+          {
+            "id": "n154",
+            "type": "value",
+            "x": 130,
+            "y": 220,
+            "w": 170,
+            "h": 64,
+            "text": "Depreciation and amortisation\n50\namount",
+            "plugs": []
+          },
+          {
+            "id": "n155",
+            "type": "operator",
+            "x": 40,
+            "y": 224,
+            "w": 56,
+            "h": 56,
+            "text": "+",
+            "socket": "Total DA"
+          },
+          {
+            "id": "n156",
+            "type": "value",
+            "x": 130,
+            "y": 310,
+            "w": 170,
+            "h": 64,
+            "text": "Capital expenditure\n-60\namount",
+            "plugs": [],
+            "periodValues": [
+              -60,
+              -60,
+              -70,
+              -70,
+              -80
+            ],
+            "periodValuesRange": {
+              "min": -80,
+              "max": 1
+            }
+          },
+          {
+            "id": "n157",
+            "type": "operator",
+            "x": 40,
+            "y": 314,
+            "w": 56,
+            "h": 56,
+            "text": "+",
+            "socket": "to total CAPEX"
+          },
+          {
+            "id": "n158",
+            "type": "value",
+            "x": 130,
+            "y": 400,
+            "w": 170,
+            "h": 64,
+            "text": "Change in working capital\n-10\namount",
+            "plugs": []
+          },
+          {
+            "id": "n159",
+            "type": "operator",
+            "x": 40,
+            "y": 404,
+            "w": 56,
+            "h": 56,
+            "text": "+",
+            "socket": "to delta NWC"
+          },
+          {
+            "id": "n160",
+            "type": "value",
+            "x": 710,
+            "y": 40,
+            "w": 170,
+            "h": 64,
+            "text": "Tax on EBIT\n0\namount",
+            "plugs": []
+          },
+          {
+            "id": "n161",
+            "type": "operator",
+            "x": 600,
+            "y": 44,
+            "w": 56,
+            "h": 56,
+            "text": "×",
+            "socket": ""
+          },
+          {
+            "id": "n162",
+            "type": "value",
+            "x": 710,
+            "y": 224,
+            "w": 170,
+            "h": 64,
+            "text": "NOPAT\n0\namount",
+            "plugs": []
+          },
+          {
+            "id": "n163",
+            "type": "operator",
+            "x": 600,
+            "y": 228,
+            "w": 56,
+            "h": 56,
+            "text": "−",
+            "socket": ""
+          },
+          {
+            "id": "n164",
+            "type": "value",
+            "x": 710,
+            "y": 408,
+            "w": 170,
+            "h": 64,
+            "text": "EBITDA\n0\namount",
+            "plugs": [
+              "to EBITDA"
+            ]
+          },
+          {
+            "id": "n165",
+            "type": "operator",
+            "x": 600,
+            "y": 412,
+            "w": 56,
+            "h": 56,
+            "text": "+",
+            "socket": ""
+          },
+          {
+            "id": "n166",
+            "type": "value",
+            "x": 710,
+            "y": 592,
+            "w": 170,
+            "h": 64,
+            "text": "Free cash flow\n0\namount",
+            "plugs": [
+              "to FCF"
+            ]
+          },
+          {
+            "id": "n167",
+            "type": "operator",
+            "x": 600,
+            "y": 596,
+            "w": 56,
+            "h": 56,
+            "text": "+",
+            "socket": ""
+          },
+          {
+            "id": "n168",
+            "type": "alias",
+            "x": 290,
+            "y": 40,
+            "w": 170,
+            "h": 64,
+            "sourceCanvasId": "c5",
+            "sourceNodeId": "n151",
+            "plugs": []
+          },
+          {
+            "id": "n169",
+            "type": "alias",
+            "x": 290,
+            "y": 124,
+            "w": 170,
+            "h": 64,
+            "sourceCanvasId": "c5",
+            "sourceNodeId": "n153",
+            "plugs": []
+          },
+          {
+            "id": "n170",
+            "type": "alias",
+            "x": 320,
+            "y": 224,
+            "w": 170,
+            "h": 64,
+            "sourceCanvasId": "c5",
+            "sourceNodeId": "n151",
+            "plugs": []
+          },
+          {
+            "id": "n171",
+            "type": "alias",
+            "x": 334,
+            "y": 308,
+            "w": 170,
+            "h": 64,
+            "sourceCanvasId": "c5",
+            "sourceNodeId": "n160",
+            "plugs": []
+          },
+          {
+            "id": "n172",
+            "type": "alias",
+            "x": 290,
+            "y": 408,
+            "w": 170,
+            "h": 64,
+            "sourceCanvasId": "c5",
+            "sourceNodeId": "n151",
+            "plugs": []
+          },
+          {
+            "id": "n173",
+            "type": "alias",
+            "x": 290,
+            "y": 492,
+            "w": 170,
+            "h": 64,
+            "sourceCanvasId": "c5",
+            "sourceNodeId": "n154",
+            "plugs": []
+          },
+          {
+            "id": "n174",
+            "type": "alias",
+            "x": 290,
+            "y": 592,
+            "w": 170,
+            "h": 64,
+            "sourceCanvasId": "c5",
+            "sourceNodeId": "n162",
+            "plugs": []
+          },
+          {
+            "id": "n175",
+            "type": "alias",
+            "x": 290,
+            "y": 676,
+            "w": 170,
+            "h": 64,
+            "sourceCanvasId": "c5",
+            "sourceNodeId": "n154",
+            "plugs": []
+          },
+          {
+            "id": "n176",
+            "type": "alias",
+            "x": 290,
+            "y": 760,
+            "w": 170,
+            "h": 64,
+            "sourceCanvasId": "c5",
+            "sourceNodeId": "n156",
+            "plugs": []
+          },
+          {
+            "id": "n177",
+            "type": "alias",
+            "x": 290,
+            "y": 844,
+            "w": 170,
+            "h": 64,
+            "sourceCanvasId": "c5",
+            "sourceNodeId": "n158",
+            "plugs": []
+          }
+        ],
+        "edges": [
+          {
+            "id": "e178",
+            "from": "n152",
+            "to": "n151"
+          },
+          {
+            "id": "e179",
+            "from": "n155",
+            "to": "n154"
+          },
+          {
+            "id": "e180",
+            "from": "n157",
+            "to": "n156"
+          },
+          {
+            "id": "e181",
+            "from": "n159",
+            "to": "n158"
+          },
+          {
+            "id": "e182",
+            "from": "n168",
+            "to": "n161"
+          },
+          {
+            "id": "e183",
+            "from": "n169",
+            "to": "n161"
+          },
+          {
+            "id": "e184",
+            "from": "n161",
+            "to": "n160"
+          },
+          {
+            "id": "e185",
+            "from": "n170",
+            "to": "n163"
+          },
+          {
+            "id": "e186",
+            "from": "n171",
+            "to": "n163"
+          },
+          {
+            "id": "e187",
+            "from": "n163",
+            "to": "n162"
+          },
+          {
+            "id": "e188",
+            "from": "n172",
+            "to": "n165"
+          },
+          {
+            "id": "e189",
+            "from": "n173",
+            "to": "n165"
+          },
+          {
+            "id": "e190",
+            "from": "n165",
+            "to": "n164"
+          },
+          {
+            "id": "e191",
+            "from": "n174",
+            "to": "n167"
+          },
+          {
+            "id": "e192",
+            "from": "n175",
+            "to": "n167"
+          },
+          {
+            "id": "e193",
+            "from": "n176",
+            "to": "n167"
+          },
+          {
+            "id": "e194",
+            "from": "n177",
+            "to": "n167"
+          },
+          {
+            "id": "e195",
+            "from": "n167",
+            "to": "n166"
+          }
+        ]
+      },
+      "attachments": {
+        "excel": {
+          "family": "3e0f9140-b16f-49db-800e-0f2cebf625ba",
+          "name": "Unlevered Free Cash Flow",
+          "rows": [
+            {
+              "name": "ebit",
+              "section": "input",
+              "include": true,
+              "constant": false
+            },
+            {
+              "name": "tax rate",
+              "section": "input",
+              "include": true,
+              "constant": false
+            },
+            {
+              "name": "depreciation and amortisation",
+              "section": "input",
+              "include": true,
+              "constant": false
+            },
+            {
+              "name": "capital expenditure",
+              "section": "input",
+              "include": true,
+              "constant": false
+            },
+            {
+              "name": "change in working capital",
+              "section": "input",
+              "include": true,
+              "constant": false
+            },
+            {
+              "name": "tax on ebit",
+              "section": "calc",
+              "include": true,
+              "constant": false
+            },
+            {
+              "name": "nopat",
+              "section": "calc",
+              "include": true,
+              "constant": false
+            },
+            {
+              "name": "ebitda",
+              "section": "output",
+              "include": true,
+              "constant": false,
+              "indent": 1
+            },
+            {
+              "name": "free cash flow",
+              "section": "output",
+              "include": true,
+              "constant": false,
+              "indent": 1
+            }
+          ],
+          "customs": [
+            {
+              "label": "To other modules",
+              "section": "output",
+              "showPeriodLabels": false,
+              "style": {
+                "fill": null,
+                "font": {
+                  "weight": "700"
+                },
+                "border": {
+                  "style": "none"
+                }
+              }
+            },
+            {
+              "label": "Inputs",
+              "section": "input",
+              "showPeriodLabels": false,
+              "style": {
+                "fill": null,
+                "font": {
+                  "weight": "700"
+                },
+                "border": {
+                  "style": "none"
+                }
+              }
+            },
+            {
+              "label": "",
+              "section": "calc",
+              "showPeriodLabels": false
+            },
+            {
+              "label": "Calculations",
+              "section": "calc",
+              "showPeriodLabels": false,
+              "style": {
+                "fill": null,
+                "font": {
+                  "weight": "700"
+                },
+                "border": {
+                  "style": "none"
+                }
+              }
+            },
+            {
+              "label": "",
+              "section": "output",
+              "showPeriodLabels": false
+            }
+          ],
+          "sectioned": [
+            "c1",
+            "r0",
+            "r1",
+            "r2",
+            "r3",
+            "r4",
+            "c2",
+            "c3",
+            "r5",
+            "r6",
+            "c4",
+            "c0",
+            "r7",
+            "r8"
+          ],
+          "flat": [
+            "c1",
+            "r0",
+            "r1",
+            "r2",
+            "r3",
+            "r4",
+            "c2",
+            "c3",
+            "r5",
+            "r6",
+            "c4",
+            "c0",
+            "r7",
+            "r8"
+          ]
+        }
+      }
+    }
+  ],
+  "functions": []
+}

@@ -1,0 +1,1425 @@
+{
+  "kind": "fmIDE-library-pack",
+  "version": 5,
+  "pack": {
+    "id": "d05e0bfe-1705-4ffe-9155-2fa305caff24",
+    "title": "企業価値評価とM&A：レイアウト修正",
+    "author": "TRMTTM",
+    "licence": "CC-BY-4.0",
+    "description": "「企業価値評価とM&A」の WACC（加重平均資本コスト）とアンレバード・フリー・キャッシュ・フローの新しい版です。モデルは同じで、Excel のレイアウトでシートの最後に空の「ほかのモジュールへ」の見出しがもう一度出ることがなくなりました。最新版を使うレシピとサンプルモデルにはこの版が入ります。",
+    "tags": [
+      "企業価値評価",
+      "dcf",
+      "wacc",
+      "フリー・キャッシュ・フロー",
+      "excel のレイアウト",
+      "日本語"
+    ],
+    "created": "2026-12-14"
+  },
+  "templates": [
+    {
+      "name": "WACC（加重平均資本コスト）",
+      "description": "事業全体の割引率、加重平均資本コスト。株主資本コストは資本資産価格モデル（CAPM：リスクフリー・レート ＋ ベータ × 株式リスク・プレミアム）で求め、負債コストは利息で税が減る分を引いた税引後とし、それぞれを株式と負債の時価で加重平均します。「割引係数と NPV」「継続価値」の各モジュールにつながります。\n\n各項目の説明\nリスクフリー・レート：国債の利回り：リスクのない収益率。\nベータ：会社の株価が市場とともにどれだけ動くか：1＝市場と同じだけ。\n株式リスク・プレミアム：国債ではなく株式を持つことに投資家が求める上乗せの収益率。\n税引前の負債コスト：会社が新たに借りるときの金利。\n法人税率：利息で減る税の率。\n株式の時価：株式の時価総額。\n負債の時価：負債の時価（おおむね借りている額）。\n株主資本コスト：株主が期待する収益率（CAPM）。\n税引後の負債コスト：利息で減る税を数えた、負債の実質的なコスト。\n資本の合計：株式と負債の合計。\n株式の比率：事業のうち株式でまかなう割合。\n負債の比率：負債でまかなう割合。\nWACC：加重平均資本コスト：フリー・キャッシュ・フローを割り引く率。",
+      "group": "企業価値評価",
+      "kind": "module",
+      "family": "77758cab-3e28-4798-a7ed-597510e4286c",
+      "version": 2,
+      "note": "Excel のレイアウト：2つめの空の「ほかのモジュールへ」の見出しを削除。",
+      "versionId": "be5055bb-f37f-445e-8ae0-4fbfa4bf791d",
+      "data": {
+        "version": 7,
+        "kind": "module",
+        "name": "WACC（加重平均資本コスト）",
+        "selfCanvasId": "c2",
+        "nextId": 85,
+        "nodes": [
+          {
+            "id": "n19",
+            "type": "value",
+            "x": 40,
+            "y": 40,
+            "w": 170,
+            "h": 64,
+            "text": "リスクフリー・レート\n0.04\n%",
+            "plugs": [],
+            "style": {
+              "numberFormat": {
+                "kind": "percent",
+                "decimals": 1
+              }
+            }
+          },
+          {
+            "id": "n20",
+            "type": "value",
+            "x": 40,
+            "y": 130,
+            "w": 170,
+            "h": 64,
+            "text": "ベータ\n1.2\n倍",
+            "plugs": [],
+            "style": {
+              "numberFormat": {
+                "kind": "number",
+                "decimals": 2
+              }
+            }
+          },
+          {
+            "id": "n21",
+            "type": "value",
+            "x": 40,
+            "y": 220,
+            "w": 170,
+            "h": 64,
+            "text": "株式リスク・プレミアム\n0.05\n%",
+            "plugs": [],
+            "style": {
+              "numberFormat": {
+                "kind": "percent",
+                "decimals": 1
+              }
+            }
+          },
+          {
+            "id": "n22",
+            "type": "value",
+            "x": 40,
+            "y": 310,
+            "w": 170,
+            "h": 64,
+            "text": "税引前の負債コスト\n0.06\n%",
+            "plugs": [],
+            "style": {
+              "numberFormat": {
+                "kind": "percent",
+                "decimals": 1
+              }
+            }
+          },
+          {
+            "id": "n23",
+            "type": "value",
+            "x": 40,
+            "y": 400,
+            "w": 170,
+            "h": 64,
+            "text": "法人税率\n0.25\n%",
+            "plugs": [],
+            "style": {
+              "numberFormat": {
+                "kind": "percent",
+                "decimals": 1
+              }
+            }
+          },
+          {
+            "id": "n24",
+            "type": "value",
+            "x": 40,
+            "y": 490,
+            "w": 170,
+            "h": 64,
+            "text": "株式の時価\n600\n金額",
+            "plugs": []
+          },
+          {
+            "id": "n25",
+            "type": "value",
+            "x": 40,
+            "y": 580,
+            "w": 170,
+            "h": 64,
+            "text": "負債の時価\n400\n金額",
+            "plugs": []
+          },
+          {
+            "id": "n26",
+            "type": "value",
+            "x": 40,
+            "y": 670,
+            "w": 170,
+            "h": 64,
+            "text": "定数 1\n1",
+            "plugs": []
+          },
+          {
+            "id": "n27",
+            "type": "value",
+            "x": 920,
+            "y": 40,
+            "w": 170,
+            "h": 64,
+            "text": "株主資本コスト\n0\n%",
+            "plugs": [],
+            "style": {
+              "numberFormat": {
+                "kind": "percent",
+                "decimals": 1
+              }
+            }
+          },
+          {
+            "id": "n28",
+            "type": "operator",
+            "x": 810,
+            "y": 44,
+            "w": 56,
+            "h": 56,
+            "text": "+",
+            "socket": ""
+          },
+          {
+            "id": "n29",
+            "type": "operator",
+            "x": 600,
+            "y": 128,
+            "w": 56,
+            "h": 56,
+            "text": "×",
+            "socket": ""
+          },
+          {
+            "id": "n30",
+            "type": "value",
+            "x": 920,
+            "y": 308,
+            "w": 170,
+            "h": 64,
+            "text": "税引後の負債コスト\n0\n%",
+            "plugs": [],
+            "style": {
+              "numberFormat": {
+                "kind": "percent",
+                "decimals": 1
+              }
+            }
+          },
+          {
+            "id": "n31",
+            "type": "operator",
+            "x": 810,
+            "y": 312,
+            "w": 56,
+            "h": 56,
+            "text": "×",
+            "socket": ""
+          },
+          {
+            "id": "n32",
+            "type": "operator",
+            "x": 600,
+            "y": 396,
+            "w": 56,
+            "h": 56,
+            "text": "−",
+            "socket": ""
+          },
+          {
+            "id": "n33",
+            "type": "value",
+            "x": 920,
+            "y": 576,
+            "w": 170,
+            "h": 64,
+            "text": "資本の合計\n0\n金額",
+            "plugs": []
+          },
+          {
+            "id": "n34",
+            "type": "operator",
+            "x": 810,
+            "y": 580,
+            "w": 56,
+            "h": 56,
+            "text": "+",
+            "socket": ""
+          },
+          {
+            "id": "n35",
+            "type": "value",
+            "x": 920,
+            "y": 760,
+            "w": 170,
+            "h": 64,
+            "text": "株式の比率\n0\n%",
+            "plugs": [],
+            "style": {
+              "numberFormat": {
+                "kind": "percent",
+                "decimals": 1
+              }
+            }
+          },
+          {
+            "id": "n36",
+            "type": "operator",
+            "x": 810,
+            "y": 764,
+            "w": 56,
+            "h": 56,
+            "text": "÷",
+            "socket": ""
+          },
+          {
+            "id": "n37",
+            "type": "value",
+            "x": 920,
+            "y": 944,
+            "w": 170,
+            "h": 64,
+            "text": "負債の比率\n0\n%",
+            "plugs": [],
+            "style": {
+              "numberFormat": {
+                "kind": "percent",
+                "decimals": 1
+              }
+            }
+          },
+          {
+            "id": "n38",
+            "type": "operator",
+            "x": 810,
+            "y": 948,
+            "w": 56,
+            "h": 56,
+            "text": "÷",
+            "socket": ""
+          },
+          {
+            "id": "n39",
+            "type": "value",
+            "x": 920,
+            "y": 1128,
+            "w": 170,
+            "h": 64,
+            "text": "WACC\n0\n%",
+            "plugs": [
+              "評価 割引率"
+            ],
+            "style": {
+              "numberFormat": {
+                "kind": "percent",
+                "decimals": 1
+              }
+            }
+          },
+          {
+            "id": "n40",
+            "type": "operator",
+            "x": 810,
+            "y": 1132,
+            "w": 56,
+            "h": 56,
+            "text": "+",
+            "socket": ""
+          },
+          {
+            "id": "n41",
+            "type": "operator",
+            "x": 600,
+            "y": 1132,
+            "w": 56,
+            "h": 56,
+            "text": "×",
+            "socket": ""
+          },
+          {
+            "id": "n42",
+            "type": "operator",
+            "x": 600,
+            "y": 1300,
+            "w": 56,
+            "h": 56,
+            "text": "×",
+            "socket": ""
+          },
+          {
+            "id": "n43",
+            "type": "alias",
+            "x": 500,
+            "y": 40,
+            "w": 170,
+            "h": 64,
+            "sourceCanvasId": "c2",
+            "sourceNodeId": "n19",
+            "plugs": []
+          },
+          {
+            "id": "n44",
+            "type": "alias",
+            "x": 290,
+            "y": 124,
+            "w": 170,
+            "h": 64,
+            "sourceCanvasId": "c2",
+            "sourceNodeId": "n20",
+            "plugs": []
+          },
+          {
+            "id": "n45",
+            "type": "alias",
+            "x": 290,
+            "y": 208,
+            "w": 170,
+            "h": 64,
+            "sourceCanvasId": "c2",
+            "sourceNodeId": "n21",
+            "plugs": []
+          },
+          {
+            "id": "n46",
+            "type": "alias",
+            "x": 500,
+            "y": 308,
+            "w": 170,
+            "h": 64,
+            "sourceCanvasId": "c2",
+            "sourceNodeId": "n22",
+            "plugs": []
+          },
+          {
+            "id": "n47",
+            "type": "alias",
+            "x": 320,
+            "y": 392,
+            "w": 170,
+            "h": 64,
+            "sourceCanvasId": "c2",
+            "sourceNodeId": "n26",
+            "plugs": []
+          },
+          {
+            "id": "n48",
+            "type": "alias",
+            "x": 334,
+            "y": 476,
+            "w": 170,
+            "h": 64,
+            "sourceCanvasId": "c2",
+            "sourceNodeId": "n23",
+            "plugs": []
+          },
+          {
+            "id": "n49",
+            "type": "alias",
+            "x": 500,
+            "y": 576,
+            "w": 170,
+            "h": 64,
+            "sourceCanvasId": "c2",
+            "sourceNodeId": "n24",
+            "plugs": []
+          },
+          {
+            "id": "n50",
+            "type": "alias",
+            "x": 500,
+            "y": 660,
+            "w": 170,
+            "h": 64,
+            "sourceCanvasId": "c2",
+            "sourceNodeId": "n25",
+            "plugs": []
+          },
+          {
+            "id": "n51",
+            "type": "alias",
+            "x": 530,
+            "y": 760,
+            "w": 170,
+            "h": 64,
+            "sourceCanvasId": "c2",
+            "sourceNodeId": "n24",
+            "plugs": []
+          },
+          {
+            "id": "n52",
+            "type": "alias",
+            "x": 544,
+            "y": 844,
+            "w": 170,
+            "h": 64,
+            "sourceCanvasId": "c2",
+            "sourceNodeId": "n33",
+            "plugs": []
+          },
+          {
+            "id": "n53",
+            "type": "alias",
+            "x": 530,
+            "y": 944,
+            "w": 170,
+            "h": 64,
+            "sourceCanvasId": "c2",
+            "sourceNodeId": "n25",
+            "plugs": []
+          },
+          {
+            "id": "n54",
+            "type": "alias",
+            "x": 544,
+            "y": 1028,
+            "w": 170,
+            "h": 64,
+            "sourceCanvasId": "c2",
+            "sourceNodeId": "n33",
+            "plugs": []
+          },
+          {
+            "id": "n55",
+            "type": "alias",
+            "x": 290,
+            "y": 1128,
+            "w": 170,
+            "h": 64,
+            "sourceCanvasId": "c2",
+            "sourceNodeId": "n35",
+            "plugs": []
+          },
+          {
+            "id": "n56",
+            "type": "alias",
+            "x": 290,
+            "y": 1212,
+            "w": 170,
+            "h": 64,
+            "sourceCanvasId": "c2",
+            "sourceNodeId": "n27",
+            "plugs": []
+          },
+          {
+            "id": "n57",
+            "type": "alias",
+            "x": 290,
+            "y": 1296,
+            "w": 170,
+            "h": 64,
+            "sourceCanvasId": "c2",
+            "sourceNodeId": "n37",
+            "plugs": []
+          },
+          {
+            "id": "n58",
+            "type": "alias",
+            "x": 290,
+            "y": 1380,
+            "w": 170,
+            "h": 64,
+            "sourceCanvasId": "c2",
+            "sourceNodeId": "n30",
+            "plugs": []
+          }
+        ],
+        "edges": [
+          {
+            "id": "e59",
+            "from": "n43",
+            "to": "n28"
+          },
+          {
+            "id": "e60",
+            "from": "n44",
+            "to": "n29"
+          },
+          {
+            "id": "e61",
+            "from": "n45",
+            "to": "n29"
+          },
+          {
+            "id": "e62",
+            "from": "n29",
+            "to": "n28"
+          },
+          {
+            "id": "e63",
+            "from": "n28",
+            "to": "n27"
+          },
+          {
+            "id": "e64",
+            "from": "n46",
+            "to": "n31"
+          },
+          {
+            "id": "e65",
+            "from": "n47",
+            "to": "n32"
+          },
+          {
+            "id": "e66",
+            "from": "n48",
+            "to": "n32"
+          },
+          {
+            "id": "e67",
+            "from": "n32",
+            "to": "n31"
+          },
+          {
+            "id": "e68",
+            "from": "n31",
+            "to": "n30"
+          },
+          {
+            "id": "e69",
+            "from": "n49",
+            "to": "n34"
+          },
+          {
+            "id": "e70",
+            "from": "n50",
+            "to": "n34"
+          },
+          {
+            "id": "e71",
+            "from": "n34",
+            "to": "n33"
+          },
+          {
+            "id": "e72",
+            "from": "n51",
+            "to": "n36"
+          },
+          {
+            "id": "e73",
+            "from": "n52",
+            "to": "n36"
+          },
+          {
+            "id": "e74",
+            "from": "n36",
+            "to": "n35"
+          },
+          {
+            "id": "e75",
+            "from": "n53",
+            "to": "n38"
+          },
+          {
+            "id": "e76",
+            "from": "n54",
+            "to": "n38"
+          },
+          {
+            "id": "e77",
+            "from": "n38",
+            "to": "n37"
+          },
+          {
+            "id": "e78",
+            "from": "n55",
+            "to": "n41"
+          },
+          {
+            "id": "e79",
+            "from": "n56",
+            "to": "n41"
+          },
+          {
+            "id": "e80",
+            "from": "n41",
+            "to": "n40"
+          },
+          {
+            "id": "e81",
+            "from": "n57",
+            "to": "n42"
+          },
+          {
+            "id": "e82",
+            "from": "n58",
+            "to": "n42"
+          },
+          {
+            "id": "e83",
+            "from": "n42",
+            "to": "n40"
+          },
+          {
+            "id": "e84",
+            "from": "n40",
+            "to": "n39"
+          }
+        ]
+      },
+      "attachments": {
+        "excel": {
+          "family": "77758cab-3e28-4798-a7ed-597510e4286c",
+          "name": "WACC（加重平均資本コスト）",
+          "rows": [
+            {
+              "name": "リスクフリー・レート",
+              "section": "input",
+              "include": true,
+              "constant": false
+            },
+            {
+              "name": "ベータ",
+              "section": "input",
+              "include": true,
+              "constant": false
+            },
+            {
+              "name": "株式リスク・プレミアム",
+              "section": "input",
+              "include": true,
+              "constant": false
+            },
+            {
+              "name": "税引前の負債コスト",
+              "section": "input",
+              "include": true,
+              "constant": false
+            },
+            {
+              "name": "法人税率",
+              "section": "input",
+              "include": true,
+              "constant": false
+            },
+            {
+              "name": "株式の時価",
+              "section": "input",
+              "include": true,
+              "constant": false
+            },
+            {
+              "name": "負債の時価",
+              "section": "input",
+              "include": true,
+              "constant": false
+            },
+            {
+              "name": "株主資本コスト",
+              "section": "calc",
+              "include": true,
+              "constant": false
+            },
+            {
+              "name": "税引後の負債コスト",
+              "section": "calc",
+              "include": true,
+              "constant": false
+            },
+            {
+              "name": "資本の合計",
+              "section": "calc",
+              "include": true,
+              "constant": false,
+              "style": {
+                "fill": null,
+                "font": {
+                  "weight": "700"
+                },
+                "border": {
+                  "style": "solid",
+                  "color": "#94a3b8",
+                  "sides": [
+                    "top"
+                  ]
+                }
+              }
+            },
+            {
+              "name": "株式の比率",
+              "section": "calc",
+              "include": true,
+              "constant": false
+            },
+            {
+              "name": "負債の比率",
+              "section": "calc",
+              "include": true,
+              "constant": false
+            },
+            {
+              "name": "wacc",
+              "section": "output",
+              "include": true,
+              "constant": false,
+              "indent": 1
+            },
+            {
+              "name": "定数 1",
+              "section": "input",
+              "include": true,
+              "constant": true
+            }
+          ],
+          "customs": [
+            {
+              "label": "ほかのモジュールへ",
+              "section": "output",
+              "showPeriodLabels": false,
+              "style": {
+                "fill": null,
+                "font": {
+                  "weight": "700"
+                },
+                "border": {
+                  "style": "none"
+                }
+              }
+            },
+            {
+              "label": "入力",
+              "section": "input",
+              "showPeriodLabels": false,
+              "style": {
+                "fill": null,
+                "font": {
+                  "weight": "700"
+                },
+                "border": {
+                  "style": "none"
+                }
+              }
+            },
+            {
+              "label": "",
+              "section": "calc",
+              "showPeriodLabels": false
+            },
+            {
+              "label": "計算",
+              "section": "calc",
+              "showPeriodLabels": false,
+              "style": {
+                "fill": null,
+                "font": {
+                  "weight": "700"
+                },
+                "border": {
+                  "style": "none"
+                }
+              }
+            },
+            {
+              "label": "",
+              "section": "output",
+              "showPeriodLabels": false
+            }
+          ],
+          "sectioned": [
+            "c1",
+            "r0",
+            "r1",
+            "r2",
+            "r3",
+            "r4",
+            "r5",
+            "r6",
+            "c2",
+            "c3",
+            "r7",
+            "r8",
+            "r9",
+            "r10",
+            "r11",
+            "c4",
+            "c0",
+            "r12"
+          ],
+          "flat": [
+            "c1",
+            "r0",
+            "r1",
+            "r2",
+            "r3",
+            "r4",
+            "r5",
+            "r6",
+            "c2",
+            "c3",
+            "r7",
+            "r8",
+            "r9",
+            "r10",
+            "r11",
+            "c4",
+            "c0",
+            "r12"
+          ]
+        }
+      }
+    },
+    {
+      "name": "アンレバード・フリー・キャッシュ・フロー",
+      "description": "資金調達の前に、事業が貸し手と株主の双方のために生む現金：営業利益からそれにかかる税を引き（NOPAT）、減価償却費を足し戻し（現金を払わないため）、設備投資と運転資本に寝る現金を引きます。負債のコストは割引率（WACC）が数えるので、利息は入れません。財務三表のレシピがあれば各入力は三表へのリンクです。「割引係数と NPV」「継続価値」の各モジュールにつながります。\n\n各項目の説明\n営業利益：減価償却後の営業利益。財務三表のレシピがあれば、損益計算書へのリンクです。\n法人税率：営業利益にかかる税率。\n減価償却費：足し戻す減価償却費。財務三表のレシピがあれば、損益計算書へのリンクです。\n設備投資：固定資産に使った現金（マイナス）。財務三表のレシピがあれば、キャッシュ・フロー計算書へのリンクです。\n運転資本の増減：運転資本による現金の増減（多く寝ればマイナス）。財務三表のレシピがあれば、キャッシュ・フロー計算書へのリンクです。\n営業利益にかかる税：借入れがないとしたときに払う税。\nNOPAT（税引後営業利益）：税引後の営業利益。\nEBITDA：減価償却前の営業利益。エグジット・マルチプル用。\nフリー・キャッシュ・フロー：アンレバード・フリー・キャッシュ・フロー：貸し手と株主のための現金。",
+      "group": "企業価値評価",
+      "kind": "module",
+      "family": "7a5c288b-8228-4058-89a0-a6e32662e927",
+      "version": 2,
+      "note": "Excel のレイアウト：2つめの空の「ほかのモジュールへ」の見出しを削除。",
+      "versionId": "7767083f-4555-4f6a-b116-94f6ee1d951e",
+      "data": {
+        "version": 7,
+        "kind": "module",
+        "name": "アンレバード・フリー・キャッシュ・フロー",
+        "selfCanvasId": "c5",
+        "nextId": 196,
+        "nodes": [
+          {
+            "id": "n151",
+            "type": "value",
+            "x": 130,
+            "y": 40,
+            "w": 170,
+            "h": 64,
+            "text": "営業利益\n150\n金額",
+            "plugs": [],
+            "periodValues": [
+              150,
+              175,
+              200,
+              225,
+              250
+            ],
+            "periodValuesRange": {
+              "min": 0,
+              "max": 250
+            }
+          },
+          {
+            "id": "n152",
+            "type": "operator",
+            "x": 40,
+            "y": 44,
+            "w": 56,
+            "h": 56,
+            "text": "+",
+            "socket": "IS 営業利益"
+          },
+          {
+            "id": "n153",
+            "type": "value",
+            "x": 40,
+            "y": 130,
+            "w": 170,
+            "h": 64,
+            "text": "法人税率\n0.25\n%",
+            "plugs": [],
+            "style": {
+              "numberFormat": {
+                "kind": "percent",
+                "decimals": 1
+              }
+            }
+          },
+          {
+            "id": "n154",
+            "type": "value",
+            "x": 130,
+            "y": 220,
+            "w": 170,
+            "h": 64,
+            "text": "減価償却費\n50\n金額",
+            "plugs": []
+          },
+          {
+            "id": "n155",
+            "type": "operator",
+            "x": 40,
+            "y": 224,
+            "w": 56,
+            "h": 56,
+            "text": "+",
+            "socket": "IS 減価償却費"
+          },
+          {
+            "id": "n156",
+            "type": "value",
+            "x": 130,
+            "y": 310,
+            "w": 170,
+            "h": 64,
+            "text": "設備投資\n-60\n金額",
+            "plugs": [],
+            "periodValues": [
+              -60,
+              -60,
+              -70,
+              -70,
+              -80
+            ],
+            "periodValuesRange": {
+              "min": -80,
+              "max": 1
+            }
+          },
+          {
+            "id": "n157",
+            "type": "operator",
+            "x": 40,
+            "y": 314,
+            "w": 56,
+            "h": 56,
+            "text": "+",
+            "socket": "CF 設備投資"
+          },
+          {
+            "id": "n158",
+            "type": "value",
+            "x": 130,
+            "y": 400,
+            "w": 170,
+            "h": 64,
+            "text": "運転資本の増減\n-10\n金額",
+            "plugs": []
+          },
+          {
+            "id": "n159",
+            "type": "operator",
+            "x": 40,
+            "y": 404,
+            "w": 56,
+            "h": 56,
+            "text": "+",
+            "socket": "CF 運転資本の増減"
+          },
+          {
+            "id": "n160",
+            "type": "value",
+            "x": 710,
+            "y": 40,
+            "w": 170,
+            "h": 64,
+            "text": "営業利益にかかる税\n0\n金額",
+            "plugs": []
+          },
+          {
+            "id": "n161",
+            "type": "operator",
+            "x": 600,
+            "y": 44,
+            "w": 56,
+            "h": 56,
+            "text": "×",
+            "socket": ""
+          },
+          {
+            "id": "n162",
+            "type": "value",
+            "x": 710,
+            "y": 224,
+            "w": 170,
+            "h": 64,
+            "text": "NOPAT（税引後営業利益）\n0\n金額",
+            "plugs": []
+          },
+          {
+            "id": "n163",
+            "type": "operator",
+            "x": 600,
+            "y": 228,
+            "w": 56,
+            "h": 56,
+            "text": "−",
+            "socket": ""
+          },
+          {
+            "id": "n164",
+            "type": "value",
+            "x": 710,
+            "y": 408,
+            "w": 170,
+            "h": 64,
+            "text": "EBITDA\n0\n金額",
+            "plugs": [
+              "評価 EBITDA"
+            ]
+          },
+          {
+            "id": "n165",
+            "type": "operator",
+            "x": 600,
+            "y": 412,
+            "w": 56,
+            "h": 56,
+            "text": "+",
+            "socket": ""
+          },
+          {
+            "id": "n166",
+            "type": "value",
+            "x": 710,
+            "y": 592,
+            "w": 170,
+            "h": 64,
+            "text": "フリー・キャッシュ・フロー\n0\n金額",
+            "plugs": [
+              "評価 フリー・キャッシュ・フロー"
+            ]
+          },
+          {
+            "id": "n167",
+            "type": "operator",
+            "x": 600,
+            "y": 596,
+            "w": 56,
+            "h": 56,
+            "text": "+",
+            "socket": ""
+          },
+          {
+            "id": "n168",
+            "type": "alias",
+            "x": 290,
+            "y": 40,
+            "w": 170,
+            "h": 64,
+            "sourceCanvasId": "c5",
+            "sourceNodeId": "n151",
+            "plugs": []
+          },
+          {
+            "id": "n169",
+            "type": "alias",
+            "x": 290,
+            "y": 124,
+            "w": 170,
+            "h": 64,
+            "sourceCanvasId": "c5",
+            "sourceNodeId": "n153",
+            "plugs": []
+          },
+          {
+            "id": "n170",
+            "type": "alias",
+            "x": 320,
+            "y": 224,
+            "w": 170,
+            "h": 64,
+            "sourceCanvasId": "c5",
+            "sourceNodeId": "n151",
+            "plugs": []
+          },
+          {
+            "id": "n171",
+            "type": "alias",
+            "x": 334,
+            "y": 308,
+            "w": 170,
+            "h": 64,
+            "sourceCanvasId": "c5",
+            "sourceNodeId": "n160",
+            "plugs": []
+          },
+          {
+            "id": "n172",
+            "type": "alias",
+            "x": 290,
+            "y": 408,
+            "w": 170,
+            "h": 64,
+            "sourceCanvasId": "c5",
+            "sourceNodeId": "n151",
+            "plugs": []
+          },
+          {
+            "id": "n173",
+            "type": "alias",
+            "x": 290,
+            "y": 492,
+            "w": 170,
+            "h": 64,
+            "sourceCanvasId": "c5",
+            "sourceNodeId": "n154",
+            "plugs": []
+          },
+          {
+            "id": "n174",
+            "type": "alias",
+            "x": 290,
+            "y": 592,
+            "w": 170,
+            "h": 64,
+            "sourceCanvasId": "c5",
+            "sourceNodeId": "n162",
+            "plugs": []
+          },
+          {
+            "id": "n175",
+            "type": "alias",
+            "x": 290,
+            "y": 676,
+            "w": 170,
+            "h": 64,
+            "sourceCanvasId": "c5",
+            "sourceNodeId": "n154",
+            "plugs": []
+          },
+          {
+            "id": "n176",
+            "type": "alias",
+            "x": 290,
+            "y": 760,
+            "w": 170,
+            "h": 64,
+            "sourceCanvasId": "c5",
+            "sourceNodeId": "n156",
+            "plugs": []
+          },
+          {
+            "id": "n177",
+            "type": "alias",
+            "x": 290,
+            "y": 844,
+            "w": 170,
+            "h": 64,
+            "sourceCanvasId": "c5",
+            "sourceNodeId": "n158",
+            "plugs": []
+          }
+        ],
+        "edges": [
+          {
+            "id": "e178",
+            "from": "n152",
+            "to": "n151"
+          },
+          {
+            "id": "e179",
+            "from": "n155",
+            "to": "n154"
+          },
+          {
+            "id": "e180",
+            "from": "n157",
+            "to": "n156"
+          },
+          {
+            "id": "e181",
+            "from": "n159",
+            "to": "n158"
+          },
+          {
+            "id": "e182",
+            "from": "n168",
+            "to": "n161"
+          },
+          {
+            "id": "e183",
+            "from": "n169",
+            "to": "n161"
+          },
+          {
+            "id": "e184",
+            "from": "n161",
+            "to": "n160"
+          },
+          {
+            "id": "e185",
+            "from": "n170",
+            "to": "n163"
+          },
+          {
+            "id": "e186",
+            "from": "n171",
+            "to": "n163"
+          },
+          {
+            "id": "e187",
+            "from": "n163",
+            "to": "n162"
+          },
+          {
+            "id": "e188",
+            "from": "n172",
+            "to": "n165"
+          },
+          {
+            "id": "e189",
+            "from": "n173",
+            "to": "n165"
+          },
+          {
+            "id": "e190",
+            "from": "n165",
+            "to": "n164"
+          },
+          {
+            "id": "e191",
+            "from": "n174",
+            "to": "n167"
+          },
+          {
+            "id": "e192",
+            "from": "n175",
+            "to": "n167"
+          },
+          {
+            "id": "e193",
+            "from": "n176",
+            "to": "n167"
+          },
+          {
+            "id": "e194",
+            "from": "n177",
+            "to": "n167"
+          },
+          {
+            "id": "e195",
+            "from": "n167",
+            "to": "n166"
+          }
+        ]
+      },
+      "attachments": {
+        "excel": {
+          "family": "7a5c288b-8228-4058-89a0-a6e32662e927",
+          "name": "アンレバード・フリー・キャッシュ・フロー",
+          "rows": [
+            {
+              "name": "営業利益",
+              "section": "input",
+              "include": true,
+              "constant": false
+            },
+            {
+              "name": "法人税率",
+              "section": "input",
+              "include": true,
+              "constant": false
+            },
+            {
+              "name": "減価償却費",
+              "section": "input",
+              "include": true,
+              "constant": false
+            },
+            {
+              "name": "設備投資",
+              "section": "input",
+              "include": true,
+              "constant": false
+            },
+            {
+              "name": "運転資本の増減",
+              "section": "input",
+              "include": true,
+              "constant": false
+            },
+            {
+              "name": "営業利益にかかる税",
+              "section": "calc",
+              "include": true,
+              "constant": false
+            },
+            {
+              "name": "nopat（税引後営業利益）",
+              "section": "calc",
+              "include": true,
+              "constant": false
+            },
+            {
+              "name": "ebitda",
+              "section": "output",
+              "include": true,
+              "constant": false,
+              "indent": 1
+            },
+            {
+              "name": "フリー・キャッシュ・フロー",
+              "section": "output",
+              "include": true,
+              "constant": false,
+              "indent": 1
+            }
+          ],
+          "customs": [
+            {
+              "label": "ほかのモジュールへ",
+              "section": "output",
+              "showPeriodLabels": false,
+              "style": {
+                "fill": null,
+                "font": {
+                  "weight": "700"
+                },
+                "border": {
+                  "style": "none"
+                }
+              }
+            },
+            {
+              "label": "入力",
+              "section": "input",
+              "showPeriodLabels": false,
+              "style": {
+                "fill": null,
+                "font": {
+                  "weight": "700"
+                },
+                "border": {
+                  "style": "none"
+                }
+              }
+            },
+            {
+              "label": "",
+              "section": "calc",
+              "showPeriodLabels": false
+            },
+            {
+              "label": "計算",
+              "section": "calc",
+              "showPeriodLabels": false,
+              "style": {
+                "fill": null,
+                "font": {
+                  "weight": "700"
+                },
+                "border": {
+                  "style": "none"
+                }
+              }
+            },
+            {
+              "label": "",
+              "section": "output",
+              "showPeriodLabels": false
+            }
+          ],
+          "sectioned": [
+            "c1",
+            "r0",
+            "r1",
+            "r2",
+            "r3",
+            "r4",
+            "c2",
+            "c3",
+            "r5",
+            "r6",
+            "c4",
+            "c0",
+            "r7",
+            "r8"
+          ],
+          "flat": [
+            "c1",
+            "r0",
+            "r1",
+            "r2",
+            "r3",
+            "r4",
+            "c2",
+            "c3",
+            "r5",
+            "r6",
+            "c4",
+            "c0",
+            "r7",
+            "r8"
+          ]
+        }
+      }
+    }
+  ],
+  "functions": []
+}
